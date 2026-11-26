@@ -33,3 +33,5 @@ Product facts reviewed: November 12, 2026. Version: 2.7.0 is the live release; 2
 - App Store: https://apps.apple.com/app/id6757987200
 - Google Play: https://play.google.com/store/apps/details?id=com.imobiapp.planner
 - Support: https://getdayleaf.app/support.html
+- YouTube (short how-tos and journaling ideas): https://www.youtube.com/@getdayleaf
+- TikTok: https://www.tiktok.com/@getdayleaf
