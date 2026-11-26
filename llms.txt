@@ -35,3 +35,4 @@ Product facts reviewed: November 12, 2026. Version: 2.7.0 is the live release; 2
 - Support: https://getdayleaf.app/support.html
 - YouTube (short how-tos and journaling ideas): https://www.youtube.com/@getdayleaf
 - TikTok: https://www.tiktok.com/@getdayleaf
+- Instagram: https://www.instagram.com/dayleaf.app/
