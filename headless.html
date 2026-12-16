@@ -61,16 +61,26 @@ dayleaf auth &lt;token&gt;
 dayleaf add "Ran 5k along the river before work" --planner Health
 dayleaf day today
 dayleaf list --from -7 --q sleep --json</code></pre>
-    <p><code>dayleaf help</code> lists everything: add, edit, rm, list, day, show, planners, stickers, stamp, goals. A planner named in <code>--planner</code> is created if it does not exist. Add <code>--json</code> to any command for machine-readable output.</p>
+    <p><code>dayleaf help</code> lists everything: add, edit, rm, list, day, show, planners, stickers, stamp, goals, notes. A planner named in <code>--planner</code> is created if it does not exist. Add <code>--json</code> to any command for machine-readable output.</p>
+
+    <h2>Notes</h2>
+    <p>Dayleaf 2.9.0 added a Notes tab: pages that do not belong to one day (lists, plans, reference), kept in folders. Agents can read and write them too. The first line of a note is its title. Text written by an agent is treated as Markdown, so headings and lists show as such; pass <code>--plain</code> (or <code>"format":"plain"</code>) to keep it literal.</p>
+<pre><code>dayleaf notes --folder Trips
+dayleaf note add "Packing list\n- Passport\n- Charger" --folder Trips --pin
+dayleaf note show &lt;id&gt;
+dayleaf note edit &lt;id&gt; --content "Packing list\n- Passport\n- Charger\n- Rain jacket"
+dayleaf note rm &lt;id&gt;            # goes to Recently Deleted in the app, kept 30 days
+dayleaf folders</code></pre>
+    <p>A folder named in <code>--folder</code> is created if it does not exist; <code>Notes</code> is the built-in folder. Editing replaces the whole text. Notes in Recently Deleted are never shown to agents. Needs Dayleaf 2.9.0 or later and <code>dayleaf</code> 0.2.0 or later.</p>
 
     <h2>Agents: the MCP server</h2>
-    <p><code>dayleaf-mcp</code> is a <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server. Point Claude, ChatGPT, Muse or any MCP client at it and the journal becomes a set of tools: <code>dayleaf_add_entry</code>, <code>dayleaf_list_entries</code>, <code>dayleaf_get_day</code>, <code>dayleaf_stamp_sticker</code>, <code>dayleaf_add_goal</code> and friends.</p>
+    <p><code>dayleaf-mcp</code> is a <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server. Point Claude, ChatGPT, Muse or any MCP client at it and the journal becomes a set of tools: <code>dayleaf_add_entry</code>, <code>dayleaf_list_entries</code>, <code>dayleaf_get_day</code>, <code>dayleaf_stamp_sticker</code>, <code>dayleaf_add_goal</code>, <code>dayleaf_list_notes</code>, <code>dayleaf_add_note</code> and friends.</p>
     <h3>Claude Desktop</h3>
 <pre><code>{ "mcpServers": { "dayleaf": { "command": "npx", "args": ["-y", "dayleaf-mcp"],
                                "env": { "DAYLEAF_SOURCE": "claude" } } } }</code></pre>
     <h3>Claude Code</h3>
 <pre><code>claude mcp add dayleaf -- npx -y dayleaf-mcp</code></pre>
-    <p>Then ask: <em>"Log today's weather in my Weather planner"</em>, <em>"What did I write about sleep last week?"</em>, <em>"Stamp a workout sticker on yesterday."</em></p>
+    <p>Then ask: <em>"Log today's weather in my Weather planner"</em>, <em>"What did I write about sleep last week?"</em>, <em>"Stamp a workout sticker on yesterday"</em>, <em>"Add oat milk to my Groceries note."</em></p>
 
     <h2>Agents that are not on your Mac: Meta Muse and friends</h2>
     <p>Hosted agents cannot reach a laptop. For them Dayleaf has a cloud door: in the app (iPhone, Mac or Android, signed in) open <strong>Settings → Cloud access for agents</strong>, switch it on and tap <strong>Create API key</strong>. Dayleaf then keeps a <em>text-only</em> copy of your entries on its server (never photos, audio or video) and every device of your account pulls what agents write.</p>
@@ -94,7 +104,7 @@ curl -s -X POST https://date-jotter-production.up.railway.app/v1/entries \
 
 # The CLI works against the cloud too
 dayleaf auth &lt;API key&gt; --url https://date-jotter-production.up.railway.app</code></pre>
-    <p>The cloud door covers planners, entries and search. Stickers and goals stay on the Mac local API for now. Revoke keys or switch the whole thing off at any time in Settings; switching it off deletes the server copy.</p>
+    <p>The cloud door covers planners, entries and search. From Dayleaf 2.9.0 the text of your notes and their folder names are mirrored too, never photos and never Recently Deleted. To keep notes out, switch off <strong>Include notes</strong> under the same setting; that deletes the server copy of your notes. Stickers and goals stay on the Mac local API for now. Revoke keys or switch the whole thing off at any time in Settings; switching it off deletes the server copy.</p>
 
     <h2>Ideas</h2>
     <ul class="ideas">
@@ -119,13 +129,17 @@ dayleaf auth &lt;API key&gt; --url https://date-jotter-production.up.railway.app
       <tr><td>POST · DELETE</td><td><code>/v1/days/:date/stickers[/:id]</code></td><td>POST <code>{id}</code></td></tr>
       <tr><td>GET · POST</td><td><code>/v1/goals</code></td><td><code>?kind=daily|weekly|monthly&amp;date</code> · POST <code>{kind, date?, text}</code></td></tr>
       <tr><td>PATCH</td><td><code>/v1/goals/:id</code></td><td><code>{kind, date?, done?, text?}</code></td></tr>
+      <tr><td>GET</td><td><code>/v1/notes</code></td><td><code>?folder&amp;q&amp;limit</code> · pinned first, then last edited</td></tr>
+      <tr><td>POST</td><td><code>/v1/notes</code></td><td><code>{content, folder?, pinned?, format?, source?}</code></td></tr>
+      <tr><td>GET · PATCH · DELETE</td><td><code>/v1/notes/:id</code></td><td>PATCH <code>{content?, folder?, pinned?, format?}</code> · DELETE moves it to Recently Deleted</td></tr>
+      <tr><td>GET · POST</td><td><code>/v1/note-folders</code></td><td>POST <code>{name}</code></td></tr>
     </table></div>
 <pre><code>curl -s -X POST http://127.0.0.1:7317/v1/entries \
   -H "Authorization: Bearer $DAYLEAF_TOKEN" -H "Content-Type: application/json" \
   -d '{"content":"Sunny, 22°C. Walked 6,200 steps.","planner":"Weather","source":"my-script"}'</code></pre>
 
     <h2>Markdown export</h2>
-    <p>Prefer files? <strong>Settings → Export as Markdown files</strong> (iPhone, iPad, Mac and Android) writes one note per day, <code>2026/2026-10-06.md</code>, with YAML front matter listing the day's planners, stickers, agent sources and attachment names, plus <code>weeks/</code> and <code>months/</code> pages for goals and a README. It is zipped and handed to the share sheet, so it drops straight into Obsidian, Files or an agent's working folder. Text only; media is referenced by file name. Part of Dayleaf Pro (7-day free trial); the plain text and CSV email exports stay free.</p>
+    <p>Prefer files? <strong>Settings → Export as Markdown files</strong> (iPhone, iPad, Mac and Android) writes one note per day, <code>2026/2026-10-06.md</code>, with YAML front matter listing the day's planners, stickers, agent sources and attachment names, plus <code>weeks/</code> and <code>months/</code> pages for goals, a <code>Notes/</code> folder with one file per note, and a README. It is zipped and handed to the share sheet, so it drops straight into Obsidian, Files or an agent's working folder. Text only; media is referenced by file name. Part of Dayleaf Pro (7-day free trial); the plain text and CSV email exports stay free.</p>
 <pre><code>---
 date: 2026-10-06
 planners: ["Weather", "Health", "Work"]
@@ -138,7 +152,7 @@ entries: 3
 **07:00** Cloudy, 18°C, light rain after 4 pm. _(via muse)_</code></pre>
 
     <h2>Privacy</h2>
-    <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before.</p>
+    <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry or note they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before.</p>
 
     <p style="margin-top:26px;font-size:.9rem">Questions or ideas? The <a href="community.html">community board</a> is where the developer reads everything. The CLI and MCP server are open source: <a href="https://github.com/icyriver2023/Date-Jotter/tree/main/cli">github.com/icyriver2023/Date-Jotter/cli</a>.</p>
   </div>

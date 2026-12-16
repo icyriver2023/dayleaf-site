@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Text size and colour in your journal: the Aa button | Dayleaf Blog</title>
+  <meta name="description" content="Dayleaf 2.9 adds text size, colour and underline to journal entries and notes. One Aa button opens every style in a single panel: four sizes, ten colours, bold, italic, headings, quotes and links. Nothing hides off screen.">
+  <link rel="canonical" href="https://getdayleaf.app/blog/text-size-and-colour.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dayleaf">
+  <meta property="og:title" content="Text size and colour in your journal: the Aa button | Dayleaf Blog">
+  <meta property="og:description" content="Dayleaf 2.9 adds text size, colour and underline to journal entries and notes. One Aa button opens every style in a single panel: four sizes, ten colours, bold, italic, headings, quotes and links. Nothing hides off screen.">
+  <meta property="og:url" content="https://getdayleaf.app/blog/text-size-and-colour.html">
+  <meta property="og:image" content="https://getdayleaf.app/assets/og-card-2.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Text size and colour in your journal: the Aa button | Dayleaf Blog">
+  <meta name="twitter:description" content="Dayleaf 2.9 adds text size, colour and underline to journal entries and notes. One Aa button opens every style in a single panel: four sizes, ten colours, bold, italic, headings, quotes and links. Nothing hides off screen.">
+  <meta name="twitter:image" content="https://getdayleaf.app/assets/og-card-2.jpg">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --paper:#F4EEE1; --paper-warm:#EDE5D4; --card:#FFFDF7; --ink:#2C2416;
+            --ink-soft:#524936; --brand:#8B6F47; --border:#D3C7B0; --leaf:#2E7D46; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Inter',-apple-system,sans-serif; color:var(--ink);
+           background:linear-gradient(180deg,var(--paper) 0%,var(--paper-warm) 100%);
+           line-height:1.7; min-height:100vh; }
+    h1,h2,h3 { font-family:'Crimson Pro',Georgia,serif; line-height:1.2; }
+    a { color:var(--brand); }
+    .wrap { max-width:720px; margin:0 auto; padding:0 24px 72px; }
+    nav { display:flex; justify-content:center; gap:26px; padding:18px 0; font-size:.95rem; font-weight:500; }
+    .brandline { text-align:center; padding:20px 0 6px; }
+    .brandline img { width:56px; height:56px; border-radius:14px; box-shadow:0 6px 18px rgba(93,72,42,.22); }
+    h1 { font-size:2.2rem; margin:18px 0 6px; text-align:center; }
+    .meta { text-align:center; color:var(--ink-soft); font-size:.9rem; margin-bottom:34px; }
+    article h2 { font-size:1.5rem; margin:34px 0 10px; }
+    article p, article li { color:#3a3226; margin-bottom:14px; }
+    article ol, article ul { padding-left:22px; }
+    article .tip { background:var(--card); border:1px solid var(--border); border-radius:14px;
+                   padding:16px 18px; font-size:.95rem; color:var(--ink-soft); }
+    article img.shot { display:block; width:100%; max-width:420px; margin:6px auto 22px; border-radius:18px;
+                       box-shadow:0 10px 30px rgba(93,72,42,.18); }
+    .cta { display:block; text-align:center; margin:44px auto 0; }
+    .post-card { display:block; background:var(--card); border:1px solid var(--border);
+                 border-radius:16px; padding:22px 24px; margin-bottom:16px;
+                 text-decoration:none; box-shadow:0 4px 14px rgba(93,72,42,.07); }
+    .post-card h2 { font-size:1.35rem; color:var(--ink); margin-bottom:4px; }
+    .post-card p { color:var(--ink-soft); font-size:.95rem; }
+    .post-card .date { font-size:.8rem; color:var(--ink-soft); }
+  </style>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKYCE4X1YG');
+  </script>
+</head>
+<body>
+  <nav><a href="../index.html">Home</a><a href="../blog/">Blog</a><a href="../community.html">Community</a><a href="../changelog.html">Changelog</a><a href="../support.html">Support</a></nav>
+  <div class="brandline"><a href="../index.html"><img src="../assets/icon.png" alt="Dayleaf"></a></div>
+  <div class="wrap">
+
+<h1>Text size and colour in your journal</h1>
+<p class="meta">Writing · December 2026</p>
+<article>
+<p>A paper journal has a hundred ways to say "this part matters": you press harder, you switch pens, you write it twice the size and draw a box around it. A typed entry has had one voice. Dayleaf 2.9 gives it a few more.</p>
+<img class="shot" src="../assets/blog/text-style-panel.jpg" alt="The Dayleaf editor with the Aa panel open: four text sizes, bold, italic, underline, headings, quote, divider, link, and a row of colours">
+<h2>One button, every style</h2>
+<p>Tap <strong>Aa</strong> on the toolbar above the keyboard. A panel opens with everything in it:</p>
+<ul>
+<li><strong>Four sizes:</strong> small, normal, large and extra large. A size applies to the words you select, so one word in a sentence can be large.</li>
+<li><strong>Bold, italic and underline.</strong></li>
+<li><strong>Headings, a quote, a divider and a link.</strong></li>
+<li><strong>Colour:</strong> ten colours and the default ink.</li>
+</ul>
+<p>Select some text and tap a style, or tap a style first and keep typing. Sizes and colours combine: large and blue, small and grey, bold inside either.</p>
+<h2>A toolbar that hides nothing</h2>
+<p>Earlier versions kept adding buttons to the toolbar until it scrolled sideways, and a button you cannot see is a feature you do not have. Several people wrote to ask where the colour button had gone. It was there, past the edge of the screen.</p>
+<p>So the toolbar is now fixed. What you see is all there is: Aa, colour, lists, the # for tags, handwriting, photos, and the key that puts the keyboard away. Everything else is one tap behind Aa. On an iPad or a Mac, where there is room, bold, italic and underline sit on the bar as well.</p>
+<h2>How it looks when you read it back</h2>
+<img class="shot" src="../assets/blog/text-style-entry.jpg" alt="A day page in Dayleaf with a styled entry: a heading, a quote with a larger word, mixed text sizes and a blue phrase">
+<p>The day page shows the entry the way you set it. Sizes scale with the line they are on, so a large word inside a heading is larger than the heading, and a small aside in a quote stays in the quote's own type.</p>
+<h2>Some uses that are better than decoration</h2>
+<ul>
+<li><strong>The one line you want to find again.</strong> Make the sentence that mattered large. When you flip back through a month, your eye lands on it.</li>
+<li><strong>A colour per kind of thing.</strong> Green for what went well, red for what to change. A weekly review becomes a matter of looking for colours.</li>
+<li><strong>Small for the footnote.</strong> The weather, who was there, what you ate: true, worth keeping, and not the point. Set it small under the entry.</li>
+<li><strong>Underline for the decision.</strong> One underlined line per entry: what you decided.</li>
+</ul>
+<h2>Underneath, it is still plain text</h2>
+<p>Bold, lists, headings and links are stored as Markdown. Size, colour and underline are stored as small standard HTML tags inside it, the kind any Markdown reader understands or quietly ignores. That is why a styled entry still exports cleanly to <a href="obsidian-markdown-vault.html">a Markdown vault</a> and reads sensibly to an agent.</p>
+<h2>Where it works</h2>
+<p>In journal entries and in notes, on iPhone, iPad, Mac and Android, and a style set on one shows the same on the other. Text styles are part of Dayleaf Pro; writing, photos, stickers and notes themselves are free.</p>
+<div class="tip">Prefer a pen to a font? The pencil button next to Aa opens a <a href="handwriting-journal.html">handwritten page</a> instead.</div>
+</article>
+<section style="margin-top:48px"><h2 style="font-family:'Crimson Pro',Georgia,serif;font-size:1.4rem;margin-bottom:14px">Keep reading</h2><a href="handwriting-journal.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">Handwriting in a digital journal</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">Write or sketch by hand in notes and entries, with a pen, a marker and an eraser.</span></a><a href="notes-and-journal-in-one-app.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">Notes and a journal in one app</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">Folders, pinned notes and search, on iPhone, iPad, Mac and Android, in your own backups.</span></a><a href="whats-new-in-2-9.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">What's new in Dayleaf 2.9</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">A Notes tab, handwriting, and text size and colour.</span></a></section>
+<div class="cta-row" style="display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:32px"><a class="cta" style="margin:0" href="https://apps.apple.com/app/id6757987200"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" style="height:52px"></a><a class="cta" href="https://play.google.com/store/apps/details?id=com.imobiapp.planner" style="margin:0"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Dayleaf on Google Play" style="height:78px;margin:-13px"></a></div>
+  </div>
+</body>
+</html>
