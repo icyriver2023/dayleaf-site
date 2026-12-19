@@ -27,6 +27,7 @@ Product facts reviewed: December 16, 2026. Version: 2.9.0 is the live release (D
 - [Dayleaf vs Journey](https://getdayleaf.app/vs-journey.html)
 - [Dayleaf vs Diarly](https://getdayleaf.app/vs-diarly.html)
 - [Dayleaf vs Daylio](https://getdayleaf.app/vs-daylio.html)
+- [Private journal app, no subscription](https://getdayleaf.app/private-journal-app.html): local-first storage, own iCloud, Face ID lock, buy Pro once
 - [Move your Day One journal to Dayleaf](https://getdayleaf.app/blog/switching-from-day-one.html): step-by-step import guide
 - [What's new in Dayleaf 2.9](https://getdayleaf.app/blog/whats-new-in-2-9.html)
 - [Notes and a journal in one app](https://getdayleaf.app/blog/notes-and-journal-in-one-app.html): what the Notes tab does and what it does not do yet
