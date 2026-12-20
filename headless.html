@@ -83,7 +83,7 @@ dayleaf folders</code></pre>
     <p>Then ask: <em>"Log today's weather in my Weather planner"</em>, <em>"What did I write about sleep last week?"</em>, <em>"Stamp a workout sticker on yesterday"</em>, <em>"Add oat milk to my Groceries note."</em></p>
 
     <h2>Agents that are not on your Mac: Meta Muse and friends</h2>
-    <p>Hosted agents cannot reach a laptop. For them Dayleaf has a cloud door: in the app (iPhone, Mac or Android, signed in) open <strong>Settings → Cloud access for agents</strong>, switch it on and tap <strong>Create API key</strong>. Dayleaf then keeps a <em>text-only</em> copy of your entries on its server (never photos, audio or video) and every device of your account pulls what agents write.</p>
+    <p>Hosted agents cannot reach a laptop. For them Dayleaf has a cloud door: in the app (iPhone, Mac or Android, signed in) open <strong>Settings → Cloud access for agents</strong>, switch it on and tap <strong>Create API key</strong>. Dayleaf then keeps a <em>text-only</em> copy of your entries on its server (your photos, audio and video are never uploaded) and every device of your account pulls what agents write.</p>
     <h3>Meta Muse</h3>
     <p>Muse builds its own connector from an MCP URL. Paste this into a Muse chat, then give it the API key when it asks through its credential flow:</p>
 <pre><code>Build a custom integration to Dayleaf. Its MCP server URL is
@@ -104,7 +104,7 @@ curl -s -X POST https://date-jotter-production.up.railway.app/v1/entries \
 
 # The CLI works against the cloud too
 dayleaf auth &lt;API key&gt; --url https://date-jotter-production.up.railway.app</code></pre>
-    <p>The cloud door covers planners, entries and search. From Dayleaf 2.9.0 the text of your notes and their folder names are mirrored too, never photos and never Recently Deleted. To keep notes out, switch off <strong>Include notes</strong> under the same setting; that deletes the server copy of your notes. Stickers and goals stay on the Mac local API for now. Revoke keys or switch the whole thing off at any time in Settings; switching it off deletes the server copy.</p>
+    <p>The cloud door covers planners, entries and search. From Dayleaf 2.9.0 the text of your notes and their folder names are mirrored too; your photos are never uploaded, and Recently Deleted is never mirrored. To keep notes out, switch off <strong>Include notes</strong> under the same setting; that deletes the server copy of your notes. Images travel the other way only, and only if you ask: switch on <strong>Allow agent images</strong> (off by default) and an agent can attach up to 4 images to an entry it writes. Those images pass through the Dayleaf server to your device, are deleted from the server once delivered, and are kept for at most 7 days if a device does not pick them up. Your own photos are still never uploaded, and agents cannot read them. Stickers and goals stay on the Mac local API for now. Revoke keys or switch the whole thing off at any time in Settings; switching it off deletes the server copy.</p>
 
     <h2>Ideas</h2>
     <ul class="ideas">
@@ -152,7 +152,7 @@ entries: 3
 **07:00** Cloudy, 18°C, light rain after 4 pm. _(via muse)_</code></pre>
 
     <h2>Privacy</h2>
-    <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry or note they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before.</p>
+    <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry or note they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before. The cloud door does not change that direction: your photos are never uploaded. Only images an agent writes can pass through the Dayleaf server to your device, only after you switch on <strong>Allow agent images</strong>, and the staged copy is deleted after delivery (within 7 days at the latest).</p>
 
     <p style="margin-top:26px;font-size:.9rem">Questions or ideas? The <a href="community.html">community board</a> is where the developer reads everything. The CLI and MCP server are open source: <a href="https://github.com/icyriver2023/Date-Jotter/tree/main/cli">github.com/icyriver2023/Date-Jotter/cli</a>.</p>
   </div>
