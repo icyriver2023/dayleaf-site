@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Dayleaf">
   <meta property="og:title" content="Headless Dayleaf, agentic journaling">
-  <meta property="og:description" content="A local API, a CLI and an MCP server so your agents can write to your journal. Nothing leaves your Mac.">
+  <meta property="og:description" content="A local API, a CLI and an MCP server so your agents can write to your journal. It answers only on your Mac.">
   <meta property="og:url" content="https://getdayleaf.app/headless.html">
   <link rel="icon" href="assets/favicon.png">
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -42,7 +42,7 @@
   <div class="container">
     <a class="back" href="index.html">← Dayleaf</a>
     <h1>Headless Dayleaf</h1>
-    <p class="lede">Your journal, open to your agents. Dayleaf for Mac can serve a small local API so scripts, the <code>dayleaf</code> command line and any MCP-capable agent can read and write entries, stickers and goals. Nothing leaves your Mac.</p>
+    <p class="lede">Your journal, open to your agents. Dayleaf for Mac can serve a small local API so scripts, the <code>dayleaf</code> command line and any MCP-capable agent can read and write entries, stickers and goals. It answers only on your Mac.</p>
 
     <div class="note">
       <p style="margin-bottom:6px"><strong>What it unlocks.</strong> An agent that already knows your calendar, your health data, your screen time or the weather can file them into Dayleaf as it would into a notebook, a line about the day's weather in a <em>Weather</em> planner, your steps and sleep in <em>Health</em>, a summary of what you shipped in <em>Work</em>. Entries written this way carry a small "via <em>name</em>" label, so your own words and an agent's notes never blur.</p>
@@ -87,6 +87,7 @@ dayleaf folders</code></pre>
     <h3>Claude and other assistants that take a connector address</h3>
     <p>Where the assistant lets you add a custom connector, give it this address and nothing else:</p>
 <pre><code>https://date-jotter-production.up.railway.app/mcp</code></pre>
+    <p>In Claude this link fills the form in for you: <a href="https://claude.ai/customize/connectors?modal=add-custom-connector&amp;connectorName=Dayleaf&amp;connectorUrl=https%3A%2F%2Fdate-jotter-production.up.railway.app%2Fmcp">Add Dayleaf to Claude</a>.</p>
     <p>A Dayleaf page opens. Paste your API key there and tap Connect. The assistant never sees that key: it gets one of its own, named after it, which you can revoke in Dayleaf.</p>
     <h3>Meta Muse</h3>
     <p>Muse builds its own connector from an MCP URL. Paste this into a Muse chat, then give it the API key when it asks through its credential flow:</p>
