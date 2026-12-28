@@ -37,6 +37,10 @@
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-CKYCE4X1YG');</script>
+<!-- geo:data (docs/geo/build.py) -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dayleaf MCP server", "alternateName": "Headless Dayleaf", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS for the local server, any system for the hosted server", "description": "Lets AI agents and scripts read and write your own Dayleaf journal: dated entries, notes and planners. MCP over stdio and Streamable HTTP, a command line and a local HTTP API.", "url": "https://getdayleaf.app/headless.html", "downloadUrl": "https://www.npmjs.com/package/dayleaf", "softwareHelp": "https://getdayleaf.app/headless.html", "sameAs": ["https://github.com/icyriver2023/dayleaf-mcp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://getdayleaf.app/about.html#zihe", "name": "Zihe Jia", "url": "https://getdayleaf.app/about.html"}, "isPartOf": {"@type": "SoftwareApplication", "name": "Dayleaf", "url": "https://getdayleaf.app/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Headless Dayleaf?", "acceptedAnswer": {"@type": "Answer", "text": "Headless Dayleaf is the set of doors that lets scripts and AI agents use your Dayleaf journal without the app's screens. There is a local API and an MCP server for the Mac app, a command line called dayleaf, and a hosted MCP server for agents that cannot reach your Mac."}}, {"@type": "Question", "name": "Can Claude read and write my journal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Desktop and Claude Code run the local server with npx -y --package=dayleaf dayleaf-mcp. Claude on the web or phone can use the hosted address as a custom connector: a Dayleaf page opens, you paste the API key from the app, and Claude gets a key of its own."}}, {"@type": "Question", "name": "Does it work with ChatGPT and other agents?", "acceptedAnswer": {"@type": "Answer", "text": "It works with any client that speaks MCP over stdio or Streamable HTTP. The hosted server accepts an API key as a bearer token, or a sign-in through the browser (OAuth 2.1) for assistants that cannot take a key, such as ChatGPT where your plan allows custom MCP connectors. Meta Muse builds its own connector from the address."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing. The local API, the command line, both MCP servers and cloud access for agents are part of the free app."}}, {"@type": "Question", "name": "What can an agent see and change?", "acceptedAnswer": {"@type": "Answer", "text": "It can read, write, edit and delete your entries and notes, and list your planners. The local server also covers stickers and goals. Your own photos and voice notes are never uploaded, and no tool returns them. Entries an agent writes are labelled with its name."}}, {"@type": "Question", "name": "Where does my text go when I use the hosted server?", "acceptedAnswer": {"@type": "Answer", "text": "To Dayleaf's server, as a text copy kept for your agents, and from there to the agent you connected. It exists only while cloud access is on; switching it off deletes the copy and ends every key. With the local server nothing is kept on Dayleaf's side, and what your agent does with what it reads is up to that agent."}}]}</script>
+<!-- /geo:data -->
 </head>
 <body>
   <div class="container">
@@ -111,6 +115,22 @@ curl -s -X POST https://date-jotter-production.up.railway.app/v1/entries \
 dayleaf auth &lt;API key&gt; --url https://date-jotter-production.up.railway.app</code></pre>
     <p>The cloud door covers planners, entries and search. From Dayleaf 2.9.0 the text of your notes and their folder names are mirrored too; your photos are never uploaded, and Recently Deleted is never mirrored. To keep notes out, switch off <strong>Include notes</strong> under the same setting; that deletes the server copy of your notes. Images travel the other way only, and only if you ask: switch on <strong>Allow agent images</strong> (off by default) and an agent can attach up to 4 images to an entry it writes. Those images pass through the Dayleaf server to your device, are deleted from the server once delivered, and are kept for at most 7 days if a device does not pick them up. Your own photos are still never uploaded, and agents cannot read them. Stickers and goals stay on the Mac local API for now. Revoke keys or switch the whole thing off at any time in Settings; switching it off deletes the server copy.</p>
 
+<!-- geo:faq (docs/geo/build.py) -->
+    <h2 id="faq">Questions people ask</h2>
+    <h3>What is Headless Dayleaf?</h3>
+    <p>Headless Dayleaf is the set of doors that lets scripts and AI agents use your Dayleaf journal without the app's screens. There is a local API and an MCP server for the Mac app, a command line called dayleaf, and a hosted MCP server for agents that cannot reach your Mac.</p>
+    <h3>Can Claude read and write my journal?</h3>
+    <p>Yes. Claude Desktop and Claude Code run the local server with npx -y --package=dayleaf dayleaf-mcp. Claude on the web or phone can use the hosted address as a custom connector: a Dayleaf page opens, you paste the API key from the app, and Claude gets a key of its own.</p>
+    <h3>Does it work with ChatGPT and other agents?</h3>
+    <p>It works with any client that speaks MCP over stdio or Streamable HTTP. The hosted server accepts an API key as a bearer token, or a sign-in through the browser (OAuth 2.1) for assistants that cannot take a key, such as ChatGPT where your plan allows custom MCP connectors. Meta Muse builds its own connector from the address.</p>
+    <h3>How much does it cost?</h3>
+    <p>Nothing. The local API, the command line, both MCP servers and cloud access for agents are part of the free app.</p>
+    <h3>What can an agent see and change?</h3>
+    <p>It can read, write, edit and delete your entries and notes, and list your planners. The local server also covers stickers and goals. Your own photos and voice notes are never uploaded, and no tool returns them. Entries an agent writes are labelled with its name.</p>
+    <h3>Where does my text go when I use the hosted server?</h3>
+    <p>To Dayleaf's server, as a text copy kept for your agents, and from there to the agent you connected. It exists only while cloud access is on; switching it off deletes the copy and ends every key. With the local server nothing is kept on Dayleaf's side, and what your agent does with what it reads is up to that agent.</p>
+
+<!-- /geo:faq -->
     <h2>Ideas</h2>
     <ul class="ideas">
       <li><strong>Evening weather line</strong>, <code>curl -s "wttr.in/San+Jose?format=%C+%t" | xargs -I{} dayleaf add "{}" --planner Weather --source wttr</code> in a nightly cron.</li>
@@ -159,7 +179,7 @@ entries: 3
     <h2>Privacy</h2>
     <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry or note they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before. The cloud door does not change that direction: your photos are never uploaded. Only images an agent writes can pass through the Dayleaf server to your device, only after you switch on <strong>Allow agent images</strong>, and the staged copy is deleted after delivery (within 7 days at the latest).</p>
 
-    <p style="margin-top:26px;font-size:.9rem">Questions or ideas? The <a href="community.html">community board</a> is where the developer reads everything. The CLI and MCP server are open source: <a href="https://github.com/icyriver2023/Date-Jotter/tree/main/cli">github.com/icyriver2023/Date-Jotter/cli</a>.</p>
+    <p style="margin-top:26px;font-size:.9rem">Questions or ideas? The <a href="community.html">community board</a> is where the developer reads everything. The CLI and MCP server are open source: <a href="https://github.com/icyriver2023/dayleaf-mcp">github.com/icyriver2023/Date-Jotter/cli</a>.</p>
   </div>
 </body>
 </html>
