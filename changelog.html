@@ -19,39 +19,6 @@
   <meta name="twitter:description" content="Every Dayleaf release, from 1.0 to today, new features, improvements, and fixes for the paper-style journal and planner app for Android, iPhone, iPad, Apple Watch, and Mac.">
   <meta name="twitter:image" content="https://getdayleaf.app/assets/og-card-2.jpg">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root { --paper:#F4EEE1; --paper-warm:#EDE5D4; --card:#FFFDF7; --ink:#2C2416;
-            --ink-soft:#524936; --brand:#8B6F47; --brand-deep:#6E5636; --border:#D3C7B0; --leaf:#2E7D46; }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'Inter',-apple-system,sans-serif; color:var(--ink);
-           background:linear-gradient(180deg,var(--paper) 0%,var(--paper-warm) 100%);
-           line-height:1.65; min-height:100vh; }
-    h1,h2 { font-family:'Crimson Pro',Georgia,serif; line-height:1.2; }
-    a { color:var(--brand); }
-    .wrap { max-width:720px; margin:0 auto; padding:0 24px 80px; }
-    nav { display:flex; justify-content:center; gap:26px; padding:18px 0; font-size:.95rem; font-weight:500; flex-wrap:wrap; }
-    .brandline { text-align:center; padding:20px 0 4px; }
-    .brandline img { width:56px; height:56px; border-radius:14px; box-shadow:0 6px 18px rgba(93,72,42,.22); }
-    h1 { font-size:2.1rem; text-align:center; margin:16px 0 4px; }
-    .sub { text-align:center; color:var(--ink-soft); margin-bottom:34px; font-size:.95rem; }
-    .release { background:var(--card); border:1px solid var(--border); border-radius:16px;
-               padding:22px 26px; margin-bottom:18px; box-shadow:0 4px 12px rgba(93,72,42,.06); }
-    .release-head { display:flex; align-items:baseline; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:10px; }
-    .release h2 { font-size:1.5rem; }
-    .tagline { font-size:1.05rem; color:var(--ink-soft); font-weight:500; }
-    .badge { font-size:.78rem; font-weight:600; color:var(--ink-soft); background:var(--paper-warm);
-             border:1px solid var(--border); padding:3px 12px; border-radius:999px; white-space:nowrap; }
-    .badge.pending { color:#fff; background:var(--leaf); border-color:var(--leaf); }
-    .release p { font-size:.95rem; color:#3a3226; margin-bottom:8px; }
-    .release ul { margin:4px 0 10px 20px; font-size:.95rem; color:#3a3226; }
-    .release li { margin-bottom:5px; }
-    .cta { text-align:center; margin-top:34px; }
-    .cta a { display:inline-block; margin:6px 4px; background:var(--brand); color:#fff; font-weight:600;
-             padding:12px 26px; border-radius:999px; text-decoration:none; font-size:.95rem; }
-  </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>
@@ -60,16 +27,35 @@
     gtag('js', new Date());
     gtag('config', 'G-CKYCE4X1YG');
   </script>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <nav><a href="index.html">Home</a><a href="blog/">Blog</a><a href="community.html">Community</a><a href="changelog.html">Changelog</a><a href="support.html">Support</a><a href="about.html">About</a></nav>
-  <div class="brandline"><a href="index.html"><img src="assets/icon.png" alt="Dayleaf"></a></div>
-  <div class="wrap">
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a></nav>
+  <a class="get" href="index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="community.html">Community</a><a href="about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page wideness">
     <h1>Changelog</h1>
     <p class="sub">Every Dayleaf release, App Store and Google Play, newest first.</p>
+    <article class="release" id="v2-10-0">
+      <div class="release-head">
+        <h2>2.10.0 <span class="tagline">Moods, your year, and no more analytics</span></h2>
+        <span class="badge">December 2026</span>
+      </div>
+      <ul><li>No analytics, ads or trackers in any Dayleaf app. <a href="blog/private-journal-for-ai-agents.html">What still leaves your device, and when</a></li><li>Mood: one tap gives a day its face, on the calendar and as a Year in Pixels</li><li>A recap of your year, with a photo from every month</li><li>Calendar events on the day's page, off until you turn them on, and read on your device only</li><li>Stickers redrawn as one set, and 278 icons with search for your own</li><li>A new first run that ends with a page on your calendar</li><li>Free now: three photos per entry or note, and export to Markdown files</li><li>A question on every blank page, and yesterday's open goals in one tap</li><li>On This Day widget, six stationery themes, and Traditional Chinese</li><li>Tap an entry's date to move it to another day</li><li>Android: saving over the Timeline no longer closes the app, and the keyboard no longer stays behind</li><li>iPhone, iPad and Mac: two entries with the same internal number no longer close the app</li><li>iPhone Duo: the open calendar reaches the fold</li><li>Photos load without freezing the editor, and big journals scroll smoothly. <a href="blog/whats-new-in-2-10.html">The whole story</a></li></ul>
+    </article>
     <article class="release" id="v2-9-0">
       <div class="release-head">
-        <h2>2.9.0 <span class="tagline">: Notes, handwriting and text you can style</span></h2>
+        <h2>2.9.0 <span class="tagline">Notes, handwriting and text you can style</span></h2>
         <span class="badge">December 16, 2026</span>
       </div>
       <ul><li>New: Notes. A tab for everything that does not belong to one day: lists, ideas, plans. Put notes in folders, pin the ones you use most, search them and add photos. Deleted notes wait 30 days in Recently Deleted. Notes are part of your iCloud and Google Drive backups and your Markdown export. <a href="blog/notes-and-journal-in-one-app.html">More about Notes</a></li><li>New: Handwriting. Write or sketch by hand in notes and journal entries, with a pen, a marker and an eraser. Tap a handwritten page to change it. Works with Apple Pencil, a finger or the mouse. <a href="blog/handwriting-journal.html">More about handwriting</a></li><li>Writing: underline words, give them a colour and make them smaller or larger. The new Aa button on the toolbar opens every style in one place, and the colour button no longer hides off screen. <a href="blog/text-size-and-colour.html">More about text styles</a></li><li>Stickers your way: drag them into your own order, hide the ones you never use, and edit a sticker you made (name, icon, colour) on every day it is on at once. Your own stickers now come first. Asked for on the <a href="community.html">feedback board</a></li><li>Timeline: tap a date to add stickers, or swipe an entry to the right. With one planner selected, days that only have stickers no longer appear</li><li>Photos: the photos from that day now show newest first. When a photo you add was taken on another day or in another city, Dayleaf offers to move the entry or use the photo's place. Read on your phone, never applied without a tap</li><li>Calendar: add entries while viewing All Planners and choose the planner in the editor. An entry with only a photo now shows on the month calendar</li><li>Fix: italics now show properly, bullets and numbers are in ink instead of the planner colour, and an empty last bullet no longer saves as a stray "-"</li><li>With Cloud access for agents on, agents can read and write notes too. Switch off Include notes to keep notes out of it</li></ul>
@@ -77,7 +63,7 @@
     </article>
     <article class="release" id="v2-8-0">
       <div class="release-head">
-        <h2>2.8.0 <span class="tagline">: Your year on one card</span></h2>
+        <h2>2.8.0 <span class="tagline">Your year on one card</span></h2>
         <span class="badge">December 1, 2026</span>
       </div>
       <ul><li>Your year on one card: every day you wrote, as a grid of the whole year, with a title picked from how you wrote it. Share it from Year in Review, or from the card that appears in December. It shows counts only, never your words or photos</li><li>Timeline: tap an entry to read all of it in place. In All Planners each entry keeps its planner's colour, and month names are easier to read on light planner colours. Asked for on the <a href="community.html">feedback board</a></li><li>Tap the month name in the calendar to jump straight to any month and year</li><li>iCloud backup now shows its progress while it uploads (for example, 2 of 5 files) instead of a spinner</li><li>The World Is Leafing is back: open the globe of anonymous writers from Settings. Sharing your own anonymous spark stays off until you turn it on</li><li>Bullet and numbered lists now keep their markers in previews</li><li>Fix: a photo deleted from inside your text no longer stays attached under it</li></ul>
@@ -85,7 +71,7 @@
     </article>
     <article class="release" id="v2-7-0">
       <div class="release-head">
-        <h2>2.7.0 <span class="tagline">: A calmer month, more private by default</span></h2>
+        <h2>2.7.0 <span class="tagline">A calmer month, more private by default</span></h2>
         <span class="badge">November 10, 2026</span>
       </div>
       <ul><li>A calmer month view: entries now show as plain text instead of coloured labels. Prefer the colours? Turn on Color Entry Labels in Settings, Calendar</li><li>More private by default: the globe of anonymous writers (The World Is Leafing) is off until you turn it on in Settings, Privacy. Nothing is shared unless you choose to</li><li>The photo calendar now shows the start of what you wrote on days without a photo, so the month reads as both pictures and words</li></ul>
@@ -93,7 +79,7 @@
     </article>
     <article class="release" id="v2-6-3">
       <div class="release-head">
-        <h2>2.6.3 <span class="tagline">: Tags</span></h2>
+        <h2>2.6.3 <span class="tagline">Tags</span></h2>
         <span class="badge">October 27, 2026</span>
       </div>
       <ul><li>Tags: write a #tag anywhere in an entry, or tap the new # button above the keyboard. Dayleaf suggests the tags you've used before as you type, and the Timeline gets a row of tag chips so you can filter your journal by them. Asked for on the <a href="community.html">feedback board</a></li><li>Day One imports keep their tags, including entries you imported earlier and haven't edited since</li><li>Prefer a cleaner calendar? Turn off Show Stickers on Calendar in Settings, Calendar. Your stickers stay on each day's page</li><li>Photos you place in your writing now show as small thumbnails, so the text stays in view. Tap one of the day's photos above the keyboard and it lands right where you're typing</li><li>Fix: picking a photo from the library while typing no longer gets stuck</li></ul>
@@ -101,7 +87,7 @@
     </article>
     <article class="release" id="v2-6-2">
       <div class="release-head">
-        <h2>2.6.2 <span class="tagline">: Writing comes first</span></h2>
+        <h2>2.6.2 <span class="tagline">Writing comes first</span></h2>
         <span class="badge">October 26, 2026</span>
       </div>
       <ul><li>Writing comes first: no more upgrade screen popping up after you save an entry or add a sticker. Pro is always one tap away in Settings</li><li>Choose the language for voice note transcripts in Settings, Appearance. Apple Watch memos follow it too</li><li>The evening reminder skips days you have already written and asks a different short question each night</li><li>Busy days stay tidy: the calendar shows a few stickers and a +N for the rest</li><li>Dayleaf lets you know when a new version is ready</li><li>Changes you make right before leaving Dayleaf now reach your other devices sooner</li><li>Fix (Android): the reminder, streak and sticker tips now appear in the standard calendar too</li><li>New on the Mac: share your timeline as a card, and the week view now fits narrow windows</li></ul>
@@ -109,7 +95,7 @@
     </article>
     <article class="release" id="v2-6-1">
       <div class="release-head">
-        <h2>2.6.1 <span class="tagline">: Share your timeline</span></h2>
+        <h2>2.6.1 <span class="tagline">Share your timeline</span></h2>
         <span class="badge">October 24, 2026</span>
       </div>
       <ul><li>Share your timeline: one tap on the Timeline turns your latest entries into a card for X, Instagram or a friend, in your planner colours, with the day's photo when there is one</li><li>The photos you took that day stay within reach while you write: a row of them now sits right above the keyboard, one tap to attach. Before, they hid as soon as the keyboard came up</li><li>Fix: the week view no longer comes up blank in a narrow pane on iPad and Mac, and collapses to a single column when the window is small</li><li>Fix (Android): tapping through to the next month could close the app on some phones</li><li>Fresh onboarding cards that match the 2.6 calendar and themes</li></ul>
@@ -117,7 +103,7 @@
     </article>
     <article class="release" id="v2-6-0">
       <div class="release-head">
-        <h2>2.6.0 <span class="tagline">: One page, any width</span></h2>
+        <h2>2.6.0 <span class="tagline">One page, any width</span></h2>
         <span class="badge">October 19, 2026</span>
       </div>
       <ul><li>Month view, reimagined: every entry is a colour chip in its planner's colour, no more bullets or "…", and a new immersive mode fills the screen with the calendar, like Google Calendar</li><li>Made for iPhone Duo and iPad: on a wide screen the calendar and the day's page sit side by side, and the grid fills the display. Android foldables and tablets get the same layout</li><li>Mac, iPad and iPhone Duo: tuck the day page away with the handle on the divider so the calendar gets the whole window. Tap a day to bring it back</li><li>New in Pro: blog-post entries. The editor formats as you write, like Notes: headings, bold, lists, quotes, links and photos right where the cursor is, from the toolbar above the keyboard. The day page shows it as an article</li><li>Six new themes: Arctic, Mocha, Academia, Neon, Marker and Seasons, which changes with the time of year. Twenty in all, each with a light and a dark face</li><li>Month chips that don't fit glide slowly to show the rest of the line. Switch it off with the button above the calendar, or in Settings › Appearance</li><li>The weekly leaderboard now ranks everyone, no account needed. Sign up free to put your name next to your number</li><li>Settings, tidied: a short list of what you use daily, with backup, agents, import/export and the rest one tap deeper</li><li>Fix: entries written by agents now reach every one of your devices, and sync no longer re-sends old deletions</li><li>Android catches up with the 2.5 features: leaderboard, friend invites, share cards, Places and Year in Review</li></ul>
@@ -125,14 +111,14 @@
     </article>
     <article class="release" id="v2-5-0">
       <div class="release-head">
-        <h2>2.5.0 <span class="tagline">: Your second brain in an agentic world</span></h2>
+        <h2>2.5.0 <span class="tagline">Your second brain in an agentic world</span></h2>
         <span class="badge">October 12, 2026</span>
       </div>
       <ul><li><a href="headless.html">Headless Dayleaf</a> on the Mac: a local API, the <code>dayleaf</code> command line and an MCP server, so scripts and agents such as Claude can read and write your journal, nothing leaves your Mac</li><li>Cloud access for agents on iPhone, Mac and Android: create an API key and hosted agents such as Meta Muse write weather, health and screen-time notes into your planners, labelled by source on every device. Off by default; text only, never photos or audio</li><li>Export your journal as Markdown files (Pro), one note per day with YAML front matter, weekly and monthly goal pages, zipped and ready for Obsidian and AI tools</li><li>Year in Review (Pro): streaks, words written, your busiest weekday and month, where the words went, most-used stickers</li><li>Places: tap the pin in the editor to tag an entry with the city you're in, or let Dayleaf add it automatically. Year in Review lights up every city you've written from on a globe</li><li>Share cards: turn any entry, your Year in Review or a streak milestone into a story-sized image to post or send</li><li>The World Is Leafing shows this week's writers and entries, and a Leaderboard: the 20 most active signed-in writers of the last 7 days, plus your own rank</li><li>Invite a friend: share your code from Settings; when they sign in and write for a few days, you both get a month of Dayleaf Pro</li><li>App Lock (Pro): a 4-digit passcode when you open Dayleaf, with an emailed reset code if you forget it</li><li>Reminders+ (Pro): write your own reminder message and add up to three more reminder times. Persistent reminder: keeps nudging every 5 minutes for an hour until you open Dayleaf, asked for on the feedback board</li><li>A guided start: the welcome tour ends in today's page with the editor open, a one-tap evening reminder appears once you've written, and you can try on any theme before deciding</li><li>iCloud backup waits for iCloud to confirm the upload and shows which device made the last backup; restore always fetches the newest copy first</li><li>Mac: the planner selector shows the selected planner by name</li></ul>
     </article>
     <article class="release" id="v2-3-0">
       <div class="release-head">
-        <h2>2.3.0 <span class="tagline">: Your journal, your drive, your week</span></h2>
+        <h2>2.3.0 <span class="tagline">Your journal, your drive, your week</span></h2>
         <span class="badge">October 6, 2026</span>
       </div>
       <ul><li>Back up to Google Drive: the same one-tap snapshot as iCloud, now also in your own Google Drive, and it restores on Android too, so switching phones keeps every entry, photo and voice note</li><li>Start the week on Monday, a new switch in Settings → Appearance, for everyone who asked</li><li>Dayleaf Pro now starts with a 7-day free trial on the yearly plan, try every theme, custom stickers, fonts and voice notes before paying anything</li><li>The World page counts every leaf from the last seven days instead of stopping at 500</li><li>Settings shows the exact build number, and Dayleaf is named correctly in system sign-in dialogs</li></ul>
@@ -146,21 +132,21 @@
     </article>
     <article class="release" id="v2-2-0">
       <div class="release-head">
-        <h2>2.2.0 <span class="tagline">: One tap, fourteen moods</span></h2>
+        <h2>2.2.0 <span class="tagline">One tap, fourteen moods</span></h2>
         <span class="badge">September 11, 2026</span>
       </div>
       <ul><li>iPhone Home Screen &amp; Lock Screen widgets: today&#x27;s page with your streak and goals you can tick off right on the widget, plus one-tap Sticker Stamp widgets</li><li>Stickers, leveled up: up to 6 per day on the calendar, one beside the date, the rest wrapping neatly below</li><li>One-tap sticker stamps from your watch face: add the Sticker Stamp complication, choose its sticker right on the face (like World Clock cities), and every tap stamps today, repeat taps count up (water ×5!) Your most-used stickers fill the face&#x27;s slots automatically, and a new Stickers complication opens the full grid, any sticker in two taps.</li><li>The timeline shows each day&#x27;s stickers, tap a sticker chip to filter, or search by sticker name</li><li>The World globe shines brighter, richer colors and glowing sparks you can actually see</li><li>Fixed: the date number could be hidden when a day had several stickers, thanks for the community report!</li><li>7 new themes: Olive, Retro, Clay, Frost, Linen, Kraft and Pop, each with a light and a dark face, and each with its own construction: Olive floats outlined wall-calendar cells, Retro leads with a poster-sized month and print rules, Clay embosses soft tiles, Linen keeps only ruled lines, Kraft frames photos as perforated stamps (Settings → Appearance → Theme)</li></ul>
     </article>
     <article class="release" id="v2-1-0">
       <div class="release-head">
-        <h2>2.1.0 <span class="tagline">: The wrist, the desk, and the world</span></h2>
+        <h2>2.1.0 <span class="tagline">The wrist, the desk, and the world</span></h2>
         <span class="badge">August 29, 2026</span>
       </div>
-      <ul><li>Apple Watch app (Dayleaf Pro): dictate entries, record voice memos, see daily, weekly &amp; monthly goals, and set a one-tap quick entry, right from your wrist</li><li>The World Is Leafing, a living globe of anonymous sparks, one for every person writing right now</li><li>Writing about a past day? Photos taken that day now appear right in the editor, attach them with one tap</li><li>Attach audio from Files, bring in your Voice Memos</li><li>Scrolling calendar: tap an empty day to start writing instantly</li><li>Polish: day view layout fixes and smoother theme switching</li><li>On This Day: revisit what you wrote on this date across the years</li><li>Dayleaf Pro: yours forever with a single purchase, or from $0.99/month at launch (today: $79.99 once, $4.99/month or $29.99/year). Extra themes, custom stickers, watch app and more; everything you already use stays free</li></ul>
+      <ul><li>Apple Watch app (Dayleaf Pro): dictate entries, record voice memos, see daily, weekly &amp; monthly goals, and set a one-tap quick entry, right from your wrist</li><li>The World Is Leafing, a living globe of anonymous sparks, one for every person writing right now</li><li>Writing about a past day? Photos taken that day now appear right in the editor, attach them with one tap</li><li>Attach audio from Files, bring in your Voice Memos</li><li>Scrolling calendar: tap an empty day to start writing instantly</li><li>Polish: day view layout fixes and smoother theme switching</li><li>On This Day: revisit what you wrote on this date across the years</li><li>Dayleaf Pro: yours forever with a single purchase, or by subscription. Extra themes, custom stickers, watch app and more; everything you already use stays free</li></ul>
     </article>
     <article class="release" id="v2-0-0">
       <div class="release-head">
-        <h2>2.0.0 <span class="tagline">: Dayleaf 2.0</span></h2>
+        <h2>2.0.0 <span class="tagline">Dayleaf 2.0</span></h2>
         <span class="badge">August 12, 2026</span>
       </div>
       <p>Dayleaf 2.0, a new name, and your journal comes home.</p>
@@ -168,7 +154,7 @@
     </article>
     <article class="release" id="v1-8-0">
       <div class="release-head">
-        <h2>1.8.0 <span class="tagline">: A new name</span></h2>
+        <h2>1.8.0 <span class="tagline">A new name</span></h2>
         <span class="badge">August 8, 2026</span>
       </div>
       <p>Meet Dayleaf, the same paper planner, now with a name to remember!</p>
@@ -176,7 +162,7 @@
     </article>
     <article class="release" id="v1-7-0">
       <div class="release-head">
-        <h2>1.7.0 <span class="tagline">: More languages</span></h2>
+        <h2>1.7.0 <span class="tagline">More languages</span></h2>
         <span class="badge">August 6, 2026</span>
       </div>
       <p>Paper Planner now speaks your language! The app is fully localized in Japanese, Korean, German, French, Italian, Spanish, and Portuguese, alongside English and Chinese.</p>
@@ -184,7 +170,7 @@
     </article>
     <article class="release" id="v1-6-0">
       <div class="release-head">
-        <h2>1.6.0 <span class="tagline">: Dayleaf goes global</span></h2>
+        <h2>1.6.0 <span class="tagline">Dayleaf goes global</span></h2>
         <span class="badge">August 2, 2026</span>
       </div>
       <p>Paper Planner now speaks your language on the App Store, listings in 11 languages including Japanese, Korean, German, French, Italian, Portuguese, and Spanish.</p>
@@ -192,7 +178,7 @@
     </article>
     <article class="release" id="v1-5-0">
       <div class="release-head">
-        <h2>1.5.0 <span class="tagline">: Polish release</span></h2>
+        <h2>1.5.0 <span class="tagline">Polish release</span></h2>
         <span class="badge">July 27, 2026</span>
       </div>
       <p>Polish release, thanks for all the feedback!</p>
@@ -200,7 +186,7 @@
     </article>
     <article class="release" id="v1-4-0">
       <div class="release-head">
-        <h2>1.4.0 <span class="tagline">: Rebuilt from the ground up</span></h2>
+        <h2>1.4.0 <span class="tagline">Rebuilt from the ground up</span></h2>
         <span class="badge">February 13, 2026</span>
       </div>
       <p>A big update, rebuilt from the ground up as a fully native app, faster and smoother everywhere.</p>
@@ -211,19 +197,29 @@
     </article>
     <article class="release" id="v1-2-0">
       <div class="release-head">
-        <h2>1.2.0 <span class="tagline">: Day view, timeline &amp; printing</span></h2>
+        <h2>1.2.0 <span class="tagline">Day view, timeline &amp; printing</span></h2>
         <span class="badge">January 25, 2026</span>
       </div>
       <ul><li>Day View</li><li>Timeline View</li><li>Print Calendar</li><li>Easier zoom in and zoom out</li><li>Additional UX improvements</li></ul>
     </article>
     <article class="release" id="v1-0">
       <div class="release-head">
-        <h2>1.0 <span class="tagline">: Hello, world</span></h2>
+        <h2>1.0 <span class="tagline">Hello, world</span></h2>
         <span class="badge">January 18, 2026</span>
       </div>
       <p>The first release, a paper-style planner and journal for iPhone and iPad.</p>
     </article>
-    <div class="cta"><a href="https://apps.apple.com/app/id6757987200">Get Dayleaf on the App Store</a> <a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner">Get it on Google Play</a></div>
-  </div>
+    
+  <!-- site:download -->
+<section class="download" aria-label="Download"><h2>Start with one line today.</h2><p>Free to download, with unlimited entries. Dayleaf Pro is available in the app.</p><div class="badges"><a href="https://apps.apple.com/app/id6757987200"><img src="assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div></section>
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="index.html#features">Features</a><a href="android.html">Android</a><a href="headless.html">AI agents and API</a><a href="changelog.html">Changelog</a><a href="invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="vs-day-one.html">Day One</a><a href="vs-apple-journal.html">Apple Journal</a><a href="vs-journey.html">Journey</a><a href="vs-diarly.html">Diarly</a><a href="vs-diarium.html">Diarium</a><a href="vs-daylio.html">Daylio</a><a href="day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="blog/">Blog</a><a href="2027-planner.html">A planner for 2027</a><a href="private-journal-app.html">Private journal app</a><a href="blog/switching-from-day-one.html">Moving from Day One</a><a href="ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="about.html">About Zihe</a><a href="community.html">Community board</a><a href="support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your account</a><a href="index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
 </body>
 </html>

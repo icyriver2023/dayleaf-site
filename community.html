@@ -19,58 +19,6 @@
   <meta name="twitter:description" content="Ask questions, request features, and talk to the Dayleaf developer, the same community board that lives inside the app.">
   <meta name="twitter:image" content="https://getdayleaf.app/assets/og-card-2.jpg">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root { --paper:#F4EEE1; --paper-warm:#EDE5D4; --card:#FFFDF7; --ink:#2C2416;
-            --ink-soft:#524936; --brand:#8B6F47; --brand-deep:#6E5636; --border:#D3C7B0; --leaf:#2E7D46; }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'Inter',-apple-system,sans-serif; color:var(--ink);
-           background:linear-gradient(180deg,var(--paper) 0%,var(--paper-warm) 100%);
-           line-height:1.6; min-height:100vh; }
-    h1,h2,h3 { font-family:'Crimson Pro',Georgia,serif; line-height:1.2; }
-    a { color:var(--brand); }
-    .wrap { max-width:720px; margin:0 auto; padding:0 24px 80px; }
-    nav { display:flex; justify-content:center; gap:26px; padding:18px 0; font-size:.95rem; font-weight:500; }
-    .brandline { text-align:center; padding:20px 0 4px; }
-    .brandline img { width:56px; height:56px; border-radius:14px; box-shadow:0 6px 18px rgba(93,72,42,.22); }
-    h1 { font-size:2.1rem; text-align:center; margin:16px 0 4px; }
-    .sub { text-align:center; color:var(--ink-soft); margin-bottom:28px; font-size:.95rem; }
-
-    .toolbar { display:flex; justify-content:space-between; align-items:center; margin-bottom:16px; gap:12px; }
-    .btn { display:inline-block; border:none; cursor:pointer; font-family:'Inter',sans-serif;
-           background:var(--brand); color:#fff; font-weight:600; font-size:.92rem;
-           padding:10px 20px; border-radius:999px; }
-    .btn.quiet { background:transparent; color:var(--brand); border:1px solid var(--border); }
-    .handle-chip { font-size:.85rem; color:var(--ink-soft); }
-    .handle-chip b { color:var(--ink); }
-
-    .post { background:var(--card); border:1px solid var(--border); border-radius:16px;
-            padding:18px 20px; margin-bottom:14px; box-shadow:0 4px 12px rgba(93,72,42,.06); }
-    .post-head { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; cursor:pointer; }
-    .post h3 { font-size:1.2rem; }
-    .who { font-size:.82rem; color:var(--ink-soft); }
-    .devbadge { display:inline-block; padding:1px 8px; border-radius:999px; background:var(--leaf);
-                color:#fff; font-size:.68rem; font-weight:600; vertical-align:middle; }
-    .post .body { color:#3a3226; font-size:.95rem; margin:8px 0 4px; white-space:pre-wrap; }
-    .replies-note { font-size:.82rem; color:var(--brand); cursor:pointer; }
-    .thread { border-top:1px solid var(--border); margin-top:12px; padding-top:12px; display:none; }
-    .reply { padding:10px 0 10px 14px; border-left:3px solid var(--paper-warm); margin-bottom:6px; }
-    .reply.dev { border-left-color:var(--leaf); background:rgba(46,125,70,.05); border-radius:0 10px 10px 0; }
-    .reply .body { margin:2px 0 0; }
-
-    form { background:var(--card); border:1px solid var(--border); border-radius:16px;
-           padding:20px; margin-bottom:20px; }
-    form label { font-size:.82rem; font-weight:600; color:var(--ink-soft); display:block; margin:10px 0 4px; }
-    form input, form textarea { width:100%; font-family:'Inter',sans-serif; font-size:.95rem;
-      padding:10px 12px; border:1px solid var(--border); border-radius:10px; background:#fff; color:var(--ink); }
-    form textarea { min-height:90px; resize:vertical; }
-    form .row { display:flex; justify-content:flex-end; gap:10px; margin-top:14px; }
-    .reply-form { margin:8px 0 0; padding:12px; }
-    .muted { color:var(--ink-soft); font-size:.9rem; text-align:center; padding:30px 0; }
-    .hidden { display:none; }
-  </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>
@@ -79,11 +27,23 @@
     gtag('js', new Date());
     gtag('config', 'G-CKYCE4X1YG');
   </script>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <nav><a href="index.html">Home</a><a href="blog/">Blog</a><a href="community.html">Community</a><a href="changelog.html">Changelog</a><a href="support.html">Support</a><a href="about.html">About</a></nav>
-  <div class="brandline"><a href="index.html"><img src="assets/icon.png" alt="Dayleaf"></a></div>
-  <div class="wrap">
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a></nav>
+  <a class="get" href="index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="community.html">Community</a><a href="about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page">
     <h1>Community</h1>
     <p class="sub">Questions, ideas, and feedback, this is the same board that lives inside the app, and the developer reads everything.</p>
 
@@ -106,7 +66,18 @@
     </form>
 
     <div id="feed"><p class="muted">Loading the board…</p></div>
-  </div>
+  <!-- site:download -->
+
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="index.html#features">Features</a><a href="android.html">Android</a><a href="headless.html">AI agents and API</a><a href="changelog.html">Changelog</a><a href="invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="vs-day-one.html">Day One</a><a href="vs-apple-journal.html">Apple Journal</a><a href="vs-journey.html">Journey</a><a href="vs-diarly.html">Diarly</a><a href="vs-diarium.html">Diarium</a><a href="vs-daylio.html">Daylio</a><a href="day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="blog/">Blog</a><a href="2027-planner.html">A planner for 2027</a><a href="private-journal-app.html">Private journal app</a><a href="blog/switching-from-day-one.html">Moving from Day One</a><a href="ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="about.html">About Zihe</a><a href="community.html">Community board</a><a href="support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your account</a><a href="index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+
 
   <script>
     const API = "https://date-jotter-production.up.railway.app";

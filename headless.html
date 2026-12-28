@@ -11,40 +11,30 @@
   <meta property="og:title" content="Headless Dayleaf, agentic journaling">
   <meta property="og:description" content="A local API, a CLI and an MCP server so your agents can write to your journal. It answers only on your Mac.">
   <meta property="og:url" content="https://getdayleaf.app/headless.html">
-  <link rel="icon" href="assets/favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', -apple-system, sans-serif; color: #2C2416; background: #F5F1E8; line-height: 1.65; padding: 24px; }
-    .container { max-width: 760px; margin: 24px auto; background: #FFFEF9; padding: 44px 40px; border-radius: 18px; border: 1px solid #E7E0D3; }
-    h1 { font-family: 'Crimson Pro', Georgia, serif; font-size: 2rem; color: #8B6F47; margin-bottom: 10px; }
-    .lede { font-size: 1.05rem; color: #4A4335; margin-bottom: 22px; }
-    h2 { font-family: 'Crimson Pro', Georgia, serif; font-size: 1.3rem; color: #8B6F47; margin: 30px 0 8px; }
-    h3 { font-size: 1rem; color: #2C2416; margin: 18px 0 6px; }
-    p, li { margin-bottom: 12px; color: #4A4335; }
-    ul, ol { padding-left: 22px; }
-    a { color: #8B6F47; }
-    .back { display: inline-block; margin-bottom: 18px; font-size: .9rem; }
-    pre { background: #2C2416; color: #F5F1E8; border-radius: 12px; padding: 14px 16px; overflow-x: auto; font-size: .86rem; line-height: 1.5; margin: 8px 0 14px; }
-    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; }
-    p code, li code, td code { background: #F5F1E8; padding: 1px 5px; border-radius: 5px; color: #5C4A2E; }
-    .note { background: #F5F1E8; border-radius: 12px; padding: 16px 18px; margin: 10px 0 18px; }
-    table { width: 100%; border-collapse: collapse; font-size: .9rem; margin: 8px 0 16px; }
-    th, td { text-align: left; padding: 8px 8px; border-bottom: 1px solid #E7E0D3; vertical-align: top; }
-    th { font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: #8B6F47; }
-    .tablebox { overflow-x: auto; }
-    .ideas li { margin-bottom: 6px; }
-  </style>
+  <link rel="icon" href="assets/icon.png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-CKYCE4X1YG');</script>
 <!-- geo:data (docs/geo/build.py) -->
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dayleaf MCP server", "alternateName": "Headless Dayleaf", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS for the local server, any system for the hosted server", "description": "Lets AI agents and scripts read and write your own Dayleaf journal: dated entries, notes and planners. MCP over stdio and Streamable HTTP, a command line and a local HTTP API.", "url": "https://getdayleaf.app/headless.html", "downloadUrl": "https://www.npmjs.com/package/dayleaf", "softwareHelp": "https://getdayleaf.app/headless.html", "sameAs": ["https://github.com/icyriver2023/dayleaf-mcp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "@id": "https://getdayleaf.app/about.html#zihe", "name": "Zihe Jia", "url": "https://getdayleaf.app/about.html"}, "isPartOf": {"@type": "SoftwareApplication", "name": "Dayleaf", "url": "https://getdayleaf.app/"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Headless Dayleaf?", "acceptedAnswer": {"@type": "Answer", "text": "Headless Dayleaf is the set of doors that lets scripts and AI agents use your Dayleaf journal without the app's screens. There is a local API and an MCP server for the Mac app, a command line called dayleaf, and a hosted MCP server for agents that cannot reach your Mac."}}, {"@type": "Question", "name": "Can Claude read and write my journal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Desktop and Claude Code run the local server with npx -y --package=dayleaf dayleaf-mcp. Claude on the web or phone can use the hosted address as a custom connector: a Dayleaf page opens, you paste the API key from the app, and Claude gets a key of its own."}}, {"@type": "Question", "name": "Does it work with ChatGPT and other agents?", "acceptedAnswer": {"@type": "Answer", "text": "It works with any client that speaks MCP over stdio or Streamable HTTP. The hosted server accepts an API key as a bearer token, or a sign-in through the browser (OAuth 2.1) for assistants that cannot take a key, such as ChatGPT where your plan allows custom MCP connectors. Meta Muse builds its own connector from the address."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing. The local API, the command line, both MCP servers and cloud access for agents are part of the free app."}}, {"@type": "Question", "name": "What can an agent see and change?", "acceptedAnswer": {"@type": "Answer", "text": "It can read, write, edit and delete your entries and notes, and list your planners. The local server also covers stickers and goals. Your own photos and voice notes are never uploaded, and no tool returns them. Entries an agent writes are labelled with its name."}}, {"@type": "Question", "name": "Where does my text go when I use the hosted server?", "acceptedAnswer": {"@type": "Answer", "text": "To Dayleaf's server, as a text copy kept for your agents, and from there to the agent you connected. It exists only while cloud access is on; switching it off deletes the copy and ends every key. With the local server nothing is kept on Dayleaf's side, and what your agent does with what it reads is up to that agent."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Dayleaf MCP server", "alternateName": "Headless Dayleaf", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS for the local server, any system for the hosted server", "description": "Lets AI agents and scripts read and write your own Dayleaf journal: dated entries, notes and planners. MCP over stdio and Streamable HTTP, a command line and a local HTTP API.", "url": "https://getdayleaf.app/headless.html", "downloadUrl": "https://www.npmjs.com/package/dayleaf", "softwareHelp": "https://getdayleaf.app/headless.html", "sameAs": ["https://github.com/icyriver2023/dayleaf-mcp"], "isAccessibleForFree": true, "author": {"@type": "Person", "@id": "https://getdayleaf.app/about.html#zihe", "name": "Zihe Jia", "url": "https://getdayleaf.app/about.html"}, "isPartOf": {"@type": "SoftwareApplication", "name": "Dayleaf", "url": "https://getdayleaf.app/"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Headless Dayleaf?", "acceptedAnswer": {"@type": "Answer", "text": "Headless Dayleaf is the set of doors that lets scripts and AI agents use your Dayleaf journal without the app's screens. There is a local API and an MCP server for the Mac app, a command line called dayleaf, and a hosted MCP server for agents that cannot reach your Mac."}}, {"@type": "Question", "name": "Can Claude read and write my journal?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Claude Desktop and Claude Code run the local server with npx -y --package=dayleaf dayleaf-mcp. Claude on the web or phone can use the hosted address as a custom connector: a Dayleaf page opens, you paste the API key from the app, and Claude gets a key of its own."}}, {"@type": "Question", "name": "Does it work with ChatGPT and other agents?", "acceptedAnswer": {"@type": "Answer", "text": "It works with any client that speaks MCP over stdio or Streamable HTTP. The hosted server accepts an API key as a bearer token, or a sign-in through the browser (OAuth 2.1) for assistants that cannot take a key, such as ChatGPT where your plan allows custom MCP connectors. Meta Muse builds its own connector from the address."}}, {"@type": "Question", "name": "Is agent access part of the free app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The local API, the command line, both MCP servers and cloud access for agents are part of the free app."}}, {"@type": "Question", "name": "What can an agent see and change?", "acceptedAnswer": {"@type": "Answer", "text": "It can read, write, edit and delete your entries and notes, and list your planners. The local server also covers stickers and goals. Your own photos and voice notes are never uploaded, and no tool returns them. Entries an agent writes are labelled with its name."}}, {"@type": "Question", "name": "Where does my text go when I use the hosted server?", "acceptedAnswer": {"@type": "Answer", "text": "To Dayleaf's server, as a text copy kept for your agents, and from there to the agent you connected. It exists only while cloud access is on; switching it off deletes the copy and ends every key. With the local server nothing is kept on Dayleaf's side, and what your agent does with what it reads is up to that agent."}}]}</script>
 <!-- /geo:data -->
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <div class="container">
-    <a class="back" href="index.html">← Dayleaf</a>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a></nav>
+  <a class="get" href="index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="community.html">Community</a><a href="about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page wideness">
     <h1>Headless Dayleaf</h1>
     <p class="lede">Your journal, open to your agents. Dayleaf for Mac can serve a small local API so scripts, the <code>dayleaf</code> command line and any MCP-capable agent can read and write entries, stickers and goals. It answers only on your Mac. The hosted server is listed in the <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=app.getdayleaf">official MCP registry</a> and on <a href="https://glama.ai/mcp/connectors/app.getdayleaf/dayleaf">Glama</a>.</p>
 
@@ -123,8 +113,8 @@ dayleaf auth &lt;API key&gt; --url https://date-jotter-production.up.railway.app
     <p>Yes. Claude Desktop and Claude Code run the local server with npx -y --package=dayleaf dayleaf-mcp. Claude on the web or phone can use the hosted address as a custom connector: a Dayleaf page opens, you paste the API key from the app, and Claude gets a key of its own.</p>
     <h3>Does it work with ChatGPT and other agents?</h3>
     <p>It works with any client that speaks MCP over stdio or Streamable HTTP. The hosted server accepts an API key as a bearer token, or a sign-in through the browser (OAuth 2.1) for assistants that cannot take a key, such as ChatGPT where your plan allows custom MCP connectors. Meta Muse builds its own connector from the address.</p>
-    <h3>How much does it cost?</h3>
-    <p>Nothing. The local API, the command line, both MCP servers and cloud access for agents are part of the free app.</p>
+    <h3>Is agent access part of the free app?</h3>
+    <p>Yes. The local API, the command line, both MCP servers and cloud access for agents are part of the free app.</p>
     <h3>What can an agent see and change?</h3>
     <p>It can read, write, edit and delete your entries and notes, and list your planners. The local server also covers stickers and goals. Your own photos and voice notes are never uploaded, and no tool returns them. Entries an agent writes are labelled with its name.</p>
     <h3>Where does my text go when I use the hosted server?</h3>
@@ -180,6 +170,17 @@ entries: 3
     <p>The API is loopback-only and off by default. The token is generated on your Mac and never sent anywhere. Agents see only what you let them query, and every entry or note they write is labelled with its source. Your journal stays on your devices and in your own iCloud or Google Drive backups, exactly as before. The cloud door does not change that direction: your photos are never uploaded. Only images an agent writes can pass through the Dayleaf server to your device, only after you switch on <strong>Allow agent images</strong>, and the staged copy is deleted after delivery (within 7 days at the latest).</p>
 
     <p style="margin-top:26px;font-size:.9rem">Questions or ideas? The <a href="community.html">community board</a> is where the developer reads everything. The CLI and MCP server are open source: <a href="https://github.com/icyriver2023/dayleaf-mcp">github.com/icyriver2023/dayleaf-mcp</a>.</p>
-  </div>
+  <!-- site:download -->
+<section class="download" aria-label="Download"><h2>Start with one line today.</h2><p>Free to download, with unlimited entries. Dayleaf Pro is available in the app.</p><div class="badges"><a href="https://apps.apple.com/app/id6757987200"><img src="assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div></section>
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="index.html#features">Features</a><a href="android.html">Android</a><a href="headless.html">AI agents and API</a><a href="changelog.html">Changelog</a><a href="invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="vs-day-one.html">Day One</a><a href="vs-apple-journal.html">Apple Journal</a><a href="vs-journey.html">Journey</a><a href="vs-diarly.html">Diarly</a><a href="vs-diarium.html">Diarium</a><a href="vs-daylio.html">Daylio</a><a href="day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="blog/">Blog</a><a href="2027-planner.html">A planner for 2027</a><a href="private-journal-app.html">Private journal app</a><a href="blog/switching-from-day-one.html">Moving from Day One</a><a href="ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="about.html">About Zihe</a><a href="community.html">Community board</a><a href="support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your account</a><a href="index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+
 </body>
 </html>

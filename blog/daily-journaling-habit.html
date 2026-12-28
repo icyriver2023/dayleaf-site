@@ -28,46 +28,23 @@
     gtag('js', new Date());
     gtag('config', 'G-CKYCE4X1YG');
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root { --paper:#F4EEE1; --paper-warm:#EDE5D4; --card:#FFFDF7; --ink:#2C2416;
-            --ink-soft:#524936; --brand:#8B6F47; --border:#D3C7B0; --leaf:#2E7D46; }
-    * { margin:0; padding:0; box-sizing:border-box; }
-    body { font-family:'Inter',-apple-system,sans-serif; color:var(--ink);
-           background:linear-gradient(180deg,var(--paper) 0%,var(--paper-warm) 100%);
-           line-height:1.7; min-height:100vh; }
-    h1,h2,h3 { font-family:'Crimson Pro',Georgia,serif; line-height:1.2; }
-    a { color:var(--brand); }
-    .wrap { max-width:720px; margin:0 auto; padding:0 24px 72px; }
-    nav { display:flex; justify-content:center; gap:26px; padding:22px 0 10px; font-size:.95rem; font-weight:500; }
-    .brandline { text-align:center; padding:20px 0 6px; }
-    .brandline img { width:56px; height:56px; border-radius:14px; box-shadow:0 6px 18px rgba(93,72,42,.22); }
-    h1 { font-size:2.2rem; margin:18px 0 6px; text-align:center; }
-    .meta { text-align:center; color:var(--ink-soft); font-size:.9rem; margin-bottom:34px; }
-    article h2 { font-size:1.5rem; margin:34px 0 10px; }
-    article p, article li { color:#3a3226; margin-bottom:14px; }
-    article ol, article ul { padding-left:22px; }
-    article .tip { background:var(--card); border:1px solid var(--border); border-radius:14px;
-                   padding:16px 18px; font-size:.95rem; color:var(--ink-soft); margin-bottom:14px; }
-    article img.shot { display:block; width:min(380px,88vw); margin:26px auto; border-radius:22px;
-                       border:1px solid var(--border); box-shadow:0 14px 36px rgba(93,72,42,.2); }
-    blockquote { border-left:3px solid var(--brand); padding:4px 0 4px 16px; color:var(--ink-soft);
-                 font-style:italic; margin-bottom:14px; }
-    .cta { display:block; text-align:center; margin:44px auto 0; }
-    .post-card { display:block; background:var(--card); border:1px solid var(--border);
-                 border-radius:16px; padding:22px 24px; margin-bottom:16px;
-                 text-decoration:none; box-shadow:0 4px 14px rgba(93,72,42,.07); }
-    .post-card h2 { font-size:1.35rem; color:var(--ink); margin-bottom:4px; }
-    .post-card p { color:var(--ink-soft); font-size:.95rem; }
-    .post-card .date { font-size:.8rem; color:var(--ink-soft); }
-  </style>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="../assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <nav><a href="../index.html">Home</a><a href="./">Blog</a><a href="../community.html">Community</a><a href="../changelog.html">Changelog</a><a href="../support.html">Support</a><a href="../about.html">About</a></nav>
-  <div class="brandline"><a href="../index.html"><img src="../assets/icon.png" alt="Dayleaf"></a></div>
-  <div class="wrap">
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/" aria-current=page>Blog</a><a href="../support.html">Support</a></nav>
+  <a class="get" href="../index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/" aria-current=page>Blog</a><a href="../support.html">Support</a><a href="../community.html">Community</a><a href="../about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page">
 <h1>How to build a daily journaling habit that sticks</h1>
 <p class="meta">Habit guide · August 29, 2026</p>
 
@@ -75,7 +52,7 @@
 <p>Every January, millions of people buy a beautiful journal. By February, most sit untouched. The problem isn't discipline, it's design. James Clear's <em>Atomic Habits</em> argues that lasting habits come from making the behavior <strong>obvious, attractive, easy, and satisfying</strong>. Here's how to apply all four to daily journaling.</p>
 <h2>Make it easy: the two-minute rule</h2>
 <p>Clear's two-minute rule says a new habit should take less than two minutes. "Journal every day" is intimidating; "write one sentence about today" is trivial. Dayleaf is built for the one-sentence entry, open the app, the calendar is right there, tap today, write a line, done. On Apple Watch it's even shorter: raise your wrist and dictate.</p>
-<img class="shot" src="../assets/blog/day-goals.jpg" alt="Daily goals and journal entries in the Dayleaf day view" loading="lazy">
+<img class="shot" src="../assets/blog/day-goals.jpg" alt="Daily goals and journal entries in the Dayleaf day view" loading="lazy" width="405" height="880">
 <h2>Make it obvious: habit stacking</h2>
 <p>Attach journaling to a habit you already have: <em>"After I pour my evening tea, I write one line in Dayleaf."</em> Set the daily reminder (Settings → Daily Reminder) to fire at that exact moment, so the cue comes to you.</p>
 <h2>Make it satisfying: the streak and the filling calendar</h2>
@@ -91,8 +68,18 @@
 <li>Write one sentence. That's day one of the chain.</li>
 </ol>
 </article>
-<section style="margin-top:48px"><h2 style="font-family:'Crimson Pro',Georgia,serif;font-size:1.4rem;margin-bottom:14px">Keep reading</h2><a href="gratitude-journal.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">Gratitude journaling: five minutes that change the day</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">The Five Minute Journal method and the research behind it, set up in Dayleaf.</span></a><a href="weekly-review-on-this-day.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">The art of looking back</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">A GTD-style weekly review powered by On This Day, timeline, and search.</span></a><a href="journaling-from-your-wrist.html" style="display:block;background:#FFFDF7;border:1px solid #D3C7B0;border-radius:14px;padding:14px 18px;margin-bottom:12px;text-decoration:none"><strong style="color:#2C2416;font-family:'Crimson Pro',Georgia,serif;font-size:1.1rem">Journaling from your wrist</strong><span style="display:block;color:#524936;font-size:.9rem;margin-top:2px">The Apple Watch app: goals at a glance and one-tap (or zero-tap) capture.</span></a></section>
-<div class="cta-row" style="display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:32px"><a class="cta" style="margin:0" href="https://apps.apple.com/app/id6757987200"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download Dayleaf on the App Store" style="height:52px"></a><a class="cta" href="https://play.google.com/store/apps/details?id=com.imobiapp.planner" style="margin:0"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get Dayleaf on Google Play" style="height:78px;margin:-13px"></a></div>
-  </div>
+<section class="next"><h2>Keep reading</h2><a href="gratitude-journal.html"><strong>Gratitude journaling: five minutes that change the day</strong><span>The Five Minute Journal method and the research behind it, set up in Dayleaf.</span></a><a href="weekly-review-on-this-day.html"><strong>The art of looking back</strong><span>A GTD-style weekly review powered by On This Day, timeline, and search.</span></a><a href="journaling-from-your-wrist.html"><strong>Journaling from your wrist</strong><span>The Apple Watch app: goals at a glance and one-tap (or zero-tap) capture.</span></a></section>
+
+  <!-- site:download -->
+<section class="download" aria-label="Download"><h2>Start with one line today.</h2><p>Free to download, with unlimited entries. Dayleaf Pro is available in the app.</p><div class="badges"><a href="https://apps.apple.com/app/id6757987200"><img src="../assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="../assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div></section>
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="../about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="../index.html#features">Features</a><a href="../android.html">Android</a><a href="../headless.html">AI agents and API</a><a href="../changelog.html">Changelog</a><a href="../invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="../vs-day-one.html">Day One</a><a href="../vs-apple-journal.html">Apple Journal</a><a href="../vs-journey.html">Journey</a><a href="../vs-diarly.html">Diarly</a><a href="../vs-diarium.html">Diarium</a><a href="../vs-daylio.html">Daylio</a><a href="../day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="../blog/">Blog</a><a href="../2027-planner.html">A planner for 2027</a><a href="../private-journal-app.html">Private journal app</a><a href="../blog/switching-from-day-one.html">Moving from Day One</a><a href="../ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="../about.html">About Zihe</a><a href="../community.html">Community board</a><a href="../support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a><a href="../delete-account.html">Delete your account</a><a href="../index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
 </body>
 </html>

@@ -6,27 +6,26 @@
   <title>You're invited to Dayleaf</title>
   <meta name="description" content="A friend invited you to Dayleaf, the journal that lives on your calendar. Use their code and you both get a month of Dayleaf Pro.">
   <meta name="robots" content="noindex">
-  <link rel="icon" href="assets/favicon.png">
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', -apple-system, sans-serif; color: #2C2416; background: #F5F1E8; line-height: 1.6; padding: 24px; }
-    .container { max-width: 520px; margin: 32px auto; background: #FFFEF9; padding: 40px 32px; border-radius: 20px; border: 1px solid #E7E0D3; text-align: center; }
-    h1 { font-family: 'Crimson Pro', Georgia, serif; font-size: 2rem; color: #8B6F47; margin-bottom: 10px; }
-    p { color: #4A4335; margin-bottom: 16px; }
-    .code { font-family: 'Crimson Pro', Georgia, serif; font-size: 3rem; letter-spacing: .25em; color: #8B6F47; background: #F5F1E8; border-radius: 14px; padding: 12px 18px; display: inline-block; margin: 8px 0 6px; }
-    .copy { display: inline-block; margin: 6px 0 22px; padding: 10px 20px; border-radius: 999px; background: #8B6F47; color: #fff; font-weight: 600; border: 0; font-size: 15px; cursor: pointer; }
-    .steps { text-align: left; background: #F5F1E8; border-radius: 14px; padding: 16px 20px; margin: 18px 0 22px; }
-    .steps li { margin: 6px 0 6px 18px; color: #4A4335; }
-    .badges { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; }
-    .badges img { height: 48px; }
-    small { color: #8A8070; font-size: 12px; }
-  </style>
+  <link rel="icon" href="assets/icon.png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-CKYCE4X1YG');</script>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <div class="container">
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a></nav>
+  <a class="get" href="index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html">Support</a><a href="community.html">Community</a><a href="about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page">
     <h1>You're invited to Dayleaf</h1>
     <p>A friend keeps their journal in Dayleaf, a diary that lives on a calendar. Use their code in the app and you both get a month of Dayleaf Pro.</p>
     <div class="code" id="code">······</div><br>
@@ -36,16 +35,24 @@
       <li>Open Settings → Invite a friend → “Have a friend's code?”, the code is pasted for you.</li>
       <li>Write for three days. Your friend gets their month too.</li>
     </ol>
-    <div class="badges">
-      <a href="https://apps.apple.com/app/id6757987200"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store"></a>
-      <a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" style="height:70px;margin:-11px"></a>
-    </div>
+    
     <p style="margin-top:18px"><small>Codes work during the first week of a new account. Up to 12 rewarded invites per person per year.</small></p>
-  </div>
+  <!-- site:download -->
+<section class="download" aria-label="Download"><h2>Start with one line today.</h2><p>Free to download, with unlimited entries. Dayleaf Pro is available in the app.</p><div class="badges"><a href="https://apps.apple.com/app/id6757987200"><img src="assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div></section>
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="index.html#features">Features</a><a href="android.html">Android</a><a href="headless.html">AI agents and API</a><a href="changelog.html">Changelog</a><a href="invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="vs-day-one.html">Day One</a><a href="vs-apple-journal.html">Apple Journal</a><a href="vs-journey.html">Journey</a><a href="vs-diarly.html">Diarly</a><a href="vs-diarium.html">Diarium</a><a href="vs-daylio.html">Daylio</a><a href="day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="blog/">Blog</a><a href="2027-planner.html">A planner for 2027</a><a href="private-journal-app.html">Private journal app</a><a href="blog/switching-from-day-one.html">Moving from Day One</a><a href="ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="about.html">About Zihe</a><a href="community.html">Community board</a><a href="support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your account</a><a href="index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+
   <script>
     var code = (location.hash || '').replace('#', '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 8);
     var el = document.getElementById('code');
-    if (code) { el.textContent = code; } else { el.textContent = ', , , , , , '; }
+    if (code) { el.textContent = code; } else { el.textContent = '······'; }
     document.getElementById('copy').addEventListener('click', function () {
       if (!code) return;
       navigator.clipboard.writeText(code).then(function () { document.getElementById('copy').textContent = 'Copied'; });

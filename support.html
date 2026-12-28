@@ -19,20 +19,6 @@
   <meta name="twitter:description" content="A journal that lives on your calendar.">
   <meta name="twitter:image" content="https://getdayleaf.app/assets/og-card-2.jpg">
   <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', -apple-system, sans-serif; color: #2C2416; background: #F5F1E8; line-height: 1.65; padding: 24px; }
-    .container { max-width: 760px; margin: 24px auto; background: #FFFEF9; padding: 44px 40px; border-radius: 18px; border: 1px solid #E7E0D2; }
-    h1 { font-family: 'Crimson Pro', Georgia, serif; font-size: 2rem; color: #8B6F47; margin-bottom: 18px; }
-    h2 { font-family: 'Crimson Pro', Georgia, serif; font-size: 1.25rem; color: #8B6F47; margin: 26px 0 8px; }
-    p, li { margin-bottom: 12px; color: #4A4335; }
-    a { color: #8B6F47; }
-    .back { display: inline-block; margin-bottom: 18px; font-size: .9rem; }
-    .contact { background: #F5F1E8; border-radius: 12px; padding: 18px 20px; margin-top: 8px; }
-  </style>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
   <script>
@@ -41,10 +27,23 @@
     gtag('js', new Date());
     gtag('config', 'G-CKYCE4X1YG');
   </script>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
 </head>
 <body>
-  <div class="container">
-    <a class="back" href="index.html">← Dayleaf</a>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html" aria-current=page>Support</a></nav>
+  <a class="get" href="index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="index.html#features">Features</a><a href="index.html#privacy">Privacy</a><a href="day-one-alternatives.html">Compare</a><a href="blog/">Blog</a><a href="support.html" aria-current=page>Support</a><a href="community.html">Community</a><a href="about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page">
     <h1>Support</h1>
 
     <div class="contact">
@@ -68,6 +67,17 @@
 
     <h2>Feature ideas</h2>
     <p>Dayleaf is built hand-in-hand with its users, several of its best features came directly from support emails and reviews. Tell us what would make it yours.</p>
-  </div>
+  <!-- site:download -->
+
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="index.html#features">Features</a><a href="android.html">Android</a><a href="headless.html">AI agents and API</a><a href="changelog.html">Changelog</a><a href="invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="vs-day-one.html">Day One</a><a href="vs-apple-journal.html">Apple Journal</a><a href="vs-journey.html">Journey</a><a href="vs-diarly.html">Diarly</a><a href="vs-diarium.html">Diarium</a><a href="vs-daylio.html">Daylio</a><a href="day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="blog/">Blog</a><a href="2027-planner.html">A planner for 2027</a><a href="private-journal-app.html">Private journal app</a><a href="blog/switching-from-day-one.html">Moving from Day One</a><a href="ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="about.html">About Zihe</a><a href="community.html">Community board</a><a href="support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of service</a><a href="delete-account.html">Delete your account</a><a href="index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+
 </body>
 </html>

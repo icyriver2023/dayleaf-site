@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A private journal your AI agent can read | Dayleaf Blog</title>
+  <meta name="description" content="How a journal can stay on your own device and still be open to Claude or another AI agent: what Dayleaf keeps local, what leaves the device and when, in one table, and how to choose between the two doors.">
+  <link rel="canonical" href="https://getdayleaf.app/blog/private-journal-for-ai-agents.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Dayleaf">
+  <meta property="og:title" content="A private journal your AI agent can read">
+  <meta property="og:description" content="How a journal can stay on your own device and still be open to Claude or another AI agent: what Dayleaf keeps local, what leaves the device and when, in one table, and how to choose between the two doors.">
+  <meta property="og:url" content="https://getdayleaf.app/blog/private-journal-for-ai-agents.html">
+  <meta property="og:image" content="https://getdayleaf.app/assets/og-2-10.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="2026-12-28">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "A private journal your AI agent can read", "description": "How a journal can stay on your own device and still be open to Claude or another AI agent: what Dayleaf keeps local, what leaves the device and when, in one table, and how to choose between the two doors.", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "image": "https://getdayleaf.app/assets/og-2-10.jpg", "mainEntityOfPage": "https://getdayleaf.app/blog/private-journal-for-ai-agents.html", "author": {"@type": "Person", "@id": "https://getdayleaf.app/about.html#zihe", "name": "Zihe Jia", "url": "https://getdayleaf.app/about.html"}, "publisher": {"@type": "Organization", "name": "Dayleaf", "url": "https://getdayleaf.app/", "logo": "https://getdayleaf.app/assets/icon.png"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Dayleaf", "item": "https://getdayleaf.app/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://getdayleaf.app/blog/"}, {"@type": "ListItem", "position": 3, "name": "A private journal your AI agent can read"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can an AI agent read my Dayleaf journal without my doing anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. Both doors are closed until you open them. On the Mac you switch on Headless Dayleaf and hand over a token. For cloud access you sign in, switch it on and create a key for each agent."}}, {"@type": "Question", "name": "Does an agent see my photos and voice notes?", "acceptedAnswer": {"@type": "Answer", "text": "No. No tool returns them, and they are never uploaded to Dayleaf's server. An agent works with text: entries, notes and planner names, and on the Mac also stickers and goals."}}, {"@type": "Question", "name": "Can I tell which entries an agent wrote?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. They carry a small label with its name, such as \"via claude\", so its words and yours stay apart."}}, {"@type": "Question", "name": "Is agent access part of the free app?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The local API, the command line, the MCP server and cloud access all are."}}, {"@type": "Question", "name": "Is the cloud copy end-to-end encrypted?", "acceptedAnswer": {"@type": "Answer", "text": "No. The connection is encrypted, but the copy is stored as text that the operator of the server could technically read. If that rules it out for you, use the door on the Mac or leave both closed."}}]}</script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-CKYCE4X1YG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CKYCE4X1YG');
+  </script>
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="../assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/" aria-current=page>Blog</a><a href="../support.html">Support</a></nav>
+  <a class="get" href="../index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/" aria-current=page>Blog</a><a href="../support.html">Support</a><a href="../community.html">Community</a><a href="../about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+<main id="main" class="page">
+<h1>A private journal your AI agent can read</h1>
+<p class="meta">December 28, 2026 · by <a href="../about.html">Zihe Jia</a>, who builds Dayleaf, so this describes my own app</p>
+<article>
+<div class="verdict"><h3>The short version</h3><p>Dayleaf saves every entry on your device first. An AI agent gets in through one of two doors, and both are closed until you open them. One is an MCP server and a small API that answer only on your own Mac. The other is cloud access, which keeps a text copy of your entries on Dayleaf's server for as long as you leave it on.</p></div>
+
+<p>People ask me two things that seem to pull in opposite directions. They want a journal nobody else can look into. They also want to ask Claude what they wrote about sleep last month. You can have both, but only if the app is plain about where the text goes, so here is where it goes.</p>
+
+<h2>Where the journal lives</h2>
+<p>When you save an entry, Dayleaf writes it to storage on your phone, tablet or computer. Photos, videos and voice notes go to the same place. You don't need an account for that, and it works on a plane.</p>
+<p>A backup copies the journal to your own iCloud Drive or your own Google Drive. It doesn't pass through a server of mine. Since version 2.10 the apps also contain no analytics, ads or trackers, so there is no quiet stream of "which button did they press" either.</p>
+
+<h2>What leaves your device, and when</h2>
+<p>This is the whole list for version 2.10, taken from the audit I keep next to the source code.</p>
+<div class="tablebox"><table>
+<tr><th>What</th><th>When</th><th>Where it goes</th><th>How to end it</th></tr>
+<tr><td>Backup of the journal</td><td>When you back up</td><td>Your own iCloud Drive or Google Drive</td><td>Delete it there</td></tr>
+<tr><td>Email address and sign-in</td><td>If you make an account, which App Lock, invites and cloud access need</td><td>Dayleaf's server. Reset mails go out through Resend</td><td>Settings, Delete Account</td></tr>
+<tr><td>Invite code, device code, network address</td><td>While you are signed in</td><td>Dayleaf's server, to prevent abuse of invites</td><td>Settings, Delete Account</td></tr>
+<tr><td>A post on the feedback board</td><td>When you post</td><td>Dayleaf's server. It is public, under a made-up nickname</td><td>Delete the post</td></tr>
+<tr><td>Coordinates</td><td>When you tag a place</td><td>Apple or Google, to turn them into the name of a city</td><td>Don't tag places</td></tr>
+<tr><td>Audio of a voice note</td><td>On iPhone, iPad and Mac, when you ask for text in a language the device can't do alone</td><td>Apple's speech recognition</td><td>Keep the audio without the text</td></tr>
+<tr><td>Text of entries and notes</td><td>Only while cloud access for agents is on</td><td>Dayleaf's server, and from there the agent you connected</td><td>Switch it off. The copy is deleted and every key stops working</td></tr>
+<tr><td>Purchases and the check for a new version</td><td>When you buy, and once a day at most</td><td>The App Store or Google Play</td><td></td></tr>
+</table></div>
+<p>Your phone may also include the journal in its own device backup, which belongs to your Apple or Google account.</p>
+
+<h2>The door on your Mac</h2>
+<p>Open Settings, Headless Dayleaf, on a Mac and switch it on. The app then answers on <code>127.0.0.1:7317</code>, an address that exists only inside that computer. You copy a token and give it to whatever should have access. For Claude Code that is one line:</p>
+<pre><code>claude mcp add dayleaf -- npx -y --package=dayleaf dayleaf-mcp</code></pre>
+<p>After that you can say "log today's weather in my Weather planner" or "what did I write about sleep last week". It covers entries, notes, planners, stickers and goals, and it works while the app is open. My server is not involved at all.</p>
+<p>One thing to keep in mind: the agent is not local just because the door is. If Claude reads a week of your journal to answer a question, that week goes to Anthropic, under its terms. Pick an agent you'd trust with the pages you let it open.</p>
+
+<h2>The door in the cloud</h2>
+<p>An assistant on your phone or on the web can't reach your Mac. For those there is Settings, Agents &amp; Integrations, Cloud access for agents, on iPhone, iPad, Mac and Android. You sign in, switch it on and create a key for each assistant. Dayleaf then keeps a text copy on its server for them to read and write. Notes can be left out with a second switch.</p>
+<p>That copy is ordinary text. It is not end-to-end encrypted, and as the person who runs the server I could technically open it. I use it only to run the feature. Still, if you write things nobody should ever be able to read, leave this door closed.</p>
+
+<h2>How I'd choose</h2>
+<ul>
+  <li><strong>You don't use an AI agent.</strong> Do nothing. Both doors are off from the start.</li>
+  <li><strong>You work on a Mac with Claude, or write scripts.</strong> Use the door on the Mac.</li>
+  <li><strong>You want an assistant like Meta Muse to add the weather or your steps every morning.</strong> Use cloud access, give it a key of its own, and leave notes out unless it needs them.</li>
+</ul>
+
+<h2>What you don't get</h2>
+<p>Dayleaf has no end-to-end encrypted journals and no live sync between devices; you back up and restore. iPhone and Android have no local door, only the Mac does. If encryption matters more to you than agents or the calendar, Day One offers it, and I say so in <a href="../vs-day-one.html">the comparison</a>.</p>
+
+<h2>Questions</h2>
+<div class="faq plain">
+<h3>Can an AI agent read my Dayleaf journal without my doing anything?</h3>
+<p>No. Both doors are closed until you open them. On the Mac you switch on Headless Dayleaf and hand over a token. For cloud access you sign in, switch it on and create a key for each agent.</p>
+<h3>Does an agent see my photos and voice notes?</h3>
+<p>No. No tool returns them, and they are never uploaded to Dayleaf's server. An agent works with text: entries, notes and planner names, and on the Mac also stickers and goals.</p>
+<h3>Can I tell which entries an agent wrote?</h3>
+<p>Yes. They carry a small label with its name, such as "via claude", so its words and yours stay apart.</p>
+<h3>Is agent access part of the free app?</h3>
+<p>Yes. The local API, the command line, the MCP server and cloud access all are.</p>
+<h3>Is the cloud copy end-to-end encrypted?</h3>
+<p>No. The connection is encrypted, but the copy is stored as text that the operator of the server could technically read. If that rules it out for you, use the door on the Mac or leave both closed.</p>
+</div>
+<p>Setup for every client is on <a href="../headless.html">the Headless Dayleaf page</a>, and the <a href="../privacy.html">privacy policy</a> has the same facts in policy language.</p>
+<section class="next"><h2>Keep reading</h2><a href="whats-new-in-2-10.html"><strong>What's new in Dayleaf 2.10</strong><span>Moods, a recap of your year, and no more analytics.</span></a><a href="ask-your-journal.html"><strong>Ask your journal</strong><span>What it is like to question a year of your own notes.</span></a><a href="automatic-health-log-mcp.html"><strong>I stopped typing my health log by hand</strong><span>Steps, sleep and heart rate, written by an agent every morning.</span></a></section>
+</article>
+<!-- site:download -->
+<section class="download" aria-label="Download"><h2>Start with one line today.</h2><p>Free to download, with unlimited entries. Dayleaf Pro is available in the app.</p><div class="badges"><a href="https://apps.apple.com/app/id6757987200"><img src="../assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="../assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div></section>
+<!-- /site:download -->
+</main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="../about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="../index.html#features">Features</a><a href="../android.html">Android</a><a href="../headless.html">AI agents and API</a><a href="../changelog.html">Changelog</a><a href="../invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="../vs-day-one.html">Day One</a><a href="../vs-apple-journal.html">Apple Journal</a><a href="../vs-journey.html">Journey</a><a href="../vs-diarly.html">Diarly</a><a href="../vs-diarium.html">Diarium</a><a href="../vs-daylio.html">Daylio</a><a href="../day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="../blog/">Blog</a><a href="../2027-planner.html">A planner for 2027</a><a href="../private-journal-app.html">Private journal app</a><a href="../blog/switching-from-day-one.html">Moving from Day One</a><a href="../ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="../about.html">About Zihe</a><a href="../community.html">Community board</a><a href="../support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a><a href="../delete-account.html">Delete your account</a><a href="../index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+</body>
+</html>
