@@ -46,69 +46,69 @@
   <div class="container">
     <a class="back" href="index.html">← Dayleaf</a>
     <h1>Privacy Policy</h1>
-    <p class="updated">Last updated: December 27, 2026</p>
+    <p class="updated">Last updated: December 28, 2026</p>
 
-    <p>Dayleaf ("we", "our", or "us") is committed to protecting your privacy. This policy explains what information the Dayleaf app handles and how.</p>
+    <p>This policy covers the Dayleaf apps for iPhone, iPad, Mac, Apple Watch and Android from version 2.10.0, and this website. Version 2.9.0, the one in the stores when this page was last updated, and older versions still send usage data to an analytics service: see <a href="#before">Versions before 2.10.0</a>.</p>
 
-    <h2>Your journal stays yours</h2>
+    <h2>The short version</h2>
     <ul>
-      <li><strong>Journal entries, photos, videos and voice notes</strong> are stored locally on your device. Entry text is sent to us only if you switch on one of the optional features below (server backup or cloud access for agents). Your photos, videos and voice notes are never sent to us. The one image path runs the other way: if you separately switch on <em>Allow agent images</em>, an image an agent writes passes through our server to your device, as described below.</li>
-      <li><strong>iCloud backup</strong> (optional) copies your journal to <em>your own</em> iCloud Drive, protected by your Apple account. We cannot read it.</li>
-      <li><strong>Server backup</strong> (optional, requires an account) encrypts and stores your entries on our servers solely so you can restore them. We do not read, analyze, or share journal content.</li>
-      <li><strong>Day One import</strong> is processed entirely on your device. Your imported archive is never uploaded anywhere by Dayleaf.</li>
+      <li>From version 2.10.0 the apps contain no analytics, ads or trackers.</li>
+      <li>Your entries, notes, photos, videos and voice notes are saved on your device. Backups go to your own iCloud or Google Drive, not to us.</li>
+      <li>If you turn on <em>Cloud access for agents</em>, our server stores a copy of your text so your assistant can reach it. It is off by default.</li>
+      <li>Accounts, invites and the public feedback board use our server too. Each one is described below.</li>
     </ul>
 
-    <h2>Cloud access for agents (optional, off by default)</h2>
-    <p>In Settings you can switch on <em>Cloud access for agents</em> so an AI assistant you choose (for example Meta Muse, Claude or Gemini) or your own script can write to and read from your journal while your phone is away. Nothing is shared until you switch it on and create an API key yourself.</p>
+    <h2>Backups</h2>
     <ul>
-      <li><strong>What is copied:</strong> the text of your entries, their dates, your planner names, and a label showing whether you or an agent wrote each entry. Your photos, videos, voice notes, stickers and goals are not copied, and agents cannot read your photos.</li>
-      <li><strong>Agent images (separate switch, off by default):</strong> if you switch on <em>Allow agent images</em>, an agent holding one of your keys can attach images to an entry it writes (up to 4 per entry). Those images are staged on our server only until your device downloads them; the staged copy is deleted after delivery and kept for at most 7 days. Nothing is staged while the switch is off, and your own photos are never uploaded.</li>
-      <li><strong>Who can read it:</strong> only a holder of one of your API keys, and us as the operator of the server. We do not read, analyze or share it, and we do not use it for advertising or to train models.</li>
-      <li><strong>Third-party assistants:</strong> when you give a key to an assistant, that provider receives whatever the assistant reads and handles it under its own privacy policy. Give a key only to services you trust.</li>
-      <li><strong>Keys:</strong> shown once, stored on our server only as a one-way hash, and revocable one by one or all at once in Settings.</li>
-      <li><strong>Deleting it:</strong> switching the feature off in Settings deletes the server-side copy and revokes every key.</li>
+      <li><strong>iCloud and Google Drive backups</strong> go to your own account, not to our server.</li>
+      <li><strong>Old server backup:</strong> early versions of the app could back up entries to our server. Current versions no longer do. If you used it, deleting your account deletes that backup.</li>
+      <li><strong>Day One import</strong> happens entirely on your device.</li>
     </ul>
 
-    <h2>The world map ("The World Is Leafing")</h2>
-    <p>This feature is off by default. It only runs if you turn it on in Settings, Privacy. Once on, Dayleaf can show a globe of anonymous activity. When you save an entry (and only if sharing is also enabled on the globe screen), the app sends a bare "someone wrote" signal with no content, no account, and no location from your device. Our server derives an approximate city-level point from the network request, blurs it by roughly 30&nbsp;km, stores only that point and a timestamp, and discards the network address. Points expire after 14 days. Nothing on the globe can identify you.</p>
-
-    <h2>Leaderboard and invites (optional)</h2>
-    <p>If you have turned on The World Is Leafing and are signed in, Dayleaf reports how many entries you wrote on each of the last seven days (a number per day, never the text) so it can rank writers on the World Is Leafing leaderboard. The board shows the display name you choose, or "Writer" and a short code until you choose one. It never shows any part of your email address. If you invite a friend, we store the invite code, the pairing between the two accounts, an anonymous device identifier used to prevent abuse, and the number of days the invited person has written, so we can grant the 30 days of Pro to each of you.</p>
-
-    <h2>Purchases</h2>
-    <p>Dayleaf Pro is sold through Apple as a one-time purchase or an optional auto-renewable subscription. Payments are processed entirely by Apple; we never see your payment details. Subscriptions renew until canceled in your device Settings. See our <a href="terms.html">Terms of Service</a> and Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use (EULA)</a>.</p>
-
-    <h2>Information you provide</h2>
+    <h2>Cloud access for agents (off by default)</h2>
+    <p>If you turn this on, our server stores the text and dates of your entries, your planner names, and your notes if you include them, so that an assistant or script holding one of your keys can read and write them. This copy is not end-to-end encrypted: it is stored as text that we, as the operator of the server, could technically read. We use it only to run this feature.</p>
     <ul>
-      <li><strong>Account information:</strong> if you create an account (including Sign in with Apple), we store your email address to identify your backups.</li>
+      <li>Your photos, videos and voice notes are not copied.</li>
+      <li>If you also allow agent images, an image your assistant sends waits on our server until your device downloads it, for 7 days at most.</li>
+      <li>Your assistant's provider receives what the assistant reads and handles it under its own policy.</li>
+      <li>Turning the feature off deletes the copy and cancels every key.</li>
     </ul>
 
-    <h2>Information collected automatically</h2>
-    <p>We use Mixpanel, a third-party analytics service, to collect anonymous usage data that helps us improve the app:</p>
-    <ul>
-      <li>Device type and OS version</li>
-      <li>Which features are used (never the content inside them)</li>
-      <li>Anonymous identifiers and app performance data</li>
-    </ul>
-    <p>Analytics never include the content of your journal entries, photos, or any media.</p>
-    <p>This website (getdayleaf.app) uses Google Analytics to measure anonymous visit statistics such as page views and referral sources. See <a href="https://policies.google.com/privacy">Google's privacy policy</a> for details.</p>
+    <h2>Journal interface on your Mac (off by default)</h2>
+    <p>If you turn on the local interface in Settings on a Mac, a script or assistant running on that same Mac can read and write your journal. It answers only on that Mac and sends nothing to us. What the script or assistant does with the text is up to it.</p>
 
-    <h2>How we use information</h2>
+    <h2>The World Is Leafing</h2>
+    <p>The globe and its leaderboard are no longer part of Dayleaf. From version 2.10.0 the app sends nothing for them. In versions up to 2.9.0 they are off unless you turned them on: the app then sends that someone wrote, which our server turns into an approximate city, and how many entries you wrote on each of the last seven days, never what you wrote. We keep the points for 14 days and the numbers for 30 days. The board shows the name you chose, or "Writer" and a short code.</p>
+
+    <h2>Accounts (optional)</h2>
+    <p>If you create an account we store your email address and either a protected form of your password or your Apple or Google sign-in id. Password reset emails are sent through Resend, which receives your email address.</p>
+
+    <h2>Invites</h2>
+    <p>While you are signed in we keep an invite code for your account together with a device code and your network address, to prevent abuse. If you use a friend's code, we also store which two accounts are connected and how many days you have written.</p>
+
+    <h2>Feedback board</h2>
+    <p>Posts and replies are public and appear under a generated nickname. We store a device id with them so you can edit or delete your own.</p>
+
+    <h2>Apple and Google services</h2>
     <ul>
-      <li>To provide the app's functionality, including optional backup and restore</li>
-      <li>To improve Dayleaf based on anonymous usage patterns</li>
-      <li>To provide customer support</li>
+      <li>Purchases are handled by Apple or Google. We never see your payment details.</li>
+      <li>If you tag a place, your device asks Apple or Google for the name of the city.</li>
+      <li>If you transcribe a voice note on an Apple device, Apple's speech recognition may process the audio on Apple's servers.</li>
+      <li>The app asks the App Store or Google Play whether a newer version exists.</li>
     </ul>
 
-    <h2>What we never do</h2>
-    <ul>
-      <li>We never sell your data.</li>
-      <li>We never show ads or share data with advertisers.</li>
-      <li>We never lock your journal in, you can export your entries at any time.</li>
-    </ul>
+    <h2 id="before">Versions before 2.10.0</h2>
+    <p>Versions up to 2.9.0 send usage data to Mixpanel, an analytics service: a device id, device type and system version, approximate location from the network address, the screens and features used, error reports, planner names, the email address of signed-in users and, on Android, the words typed into journal search. On Apple devices they also ask Apple whether the install came from an App Store ad, and pass the answer on to Mixpanel. The text of entries is not sent. Updating to 2.10.0 stops all of this. What was sent before stays in our Mixpanel account until we delete it.</p>
 
-    <h2>Data deletion</h2>
-    <p>You can delete your account at any time from Settings inside the app. That deletes everything our server keeps for it: the account, the text copy for agents, keys, sign-ins, invite records, leaderboard counts and any old server backup. Posts on the public feedback board are not tied to your account: delete them there. Local data is removed when you delete the app; iCloud backups can be removed from your iCloud Drive.</p>
+    <h2>This website</h2>
+    <p>getdayleaf.app uses Google Analytics to count visits, such as page views and where visitors come from. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>. The apps do not use it.</p>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li>Settings, Delete Account deletes your account and everything our server keeps for it: the text copy for agents, keys, sign-ins, invite records and any old server backup.</li>
+      <li>Posts on the public feedback board are not tied to your account. Delete them there, from the device you wrote them on, or email us.</li>
+      <li>Deleting the app removes the journal from that device. Backups stay in your own iCloud Drive or Google Drive until you remove them.</li>
+    </ul>
 
     <h2>Children's privacy</h2>
     <p>Dayleaf is not directed at children under 13, and we do not knowingly collect personal information from them.</p>
