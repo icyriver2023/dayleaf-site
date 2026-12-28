@@ -86,7 +86,7 @@ dayleaf auth &lt;token&gt;
 <p>The <code>--source</code> flag is what paints the chip. Use anything you like; "wttr" is honest.</p>
 
 <h2>🤖 Way three: let Claude do it when you ask</h2>
-<p>With the MCP server attached to Claude Desktop or Claude Code (<code>claude mcp add dayleaf -- npx -y dayleaf-mcp</code>), you can just say <em>"log today's weather in my Weather planner"</em> whenever you think of it. Claude looks the weather up, writes the line, and the chip says <strong>via claude</strong>.</p>
+<p>With the MCP server attached to Claude Desktop or Claude Code (<code>claude mcp add dayleaf -- npx -y --package=dayleaf dayleaf-mcp</code>), you can just say <em>"log today's weather in my Weather planner"</em> whenever you think of it. Claude looks the weather up, writes the line, and the chip says <strong>via claude</strong>.</p>
 
 <h2>Why a separate planner</h2>
 <p>Keep agent-written lines in their own planner. It gets its own colour on the calendar, you can hide it with one tap when you want only your words, and your Year in Review counts it separately. Your streak is still yours: agent entries do not count toward it.</p>

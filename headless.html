@@ -76,14 +76,18 @@ dayleaf folders</code></pre>
     <h2>Agents: the MCP server</h2>
     <p><code>dayleaf-mcp</code> is a <a href="https://modelcontextprotocol.io">Model Context Protocol</a> server. Point Claude, ChatGPT, Muse or any MCP client at it and the journal becomes a set of tools: <code>dayleaf_add_entry</code>, <code>dayleaf_list_entries</code>, <code>dayleaf_get_day</code>, <code>dayleaf_stamp_sticker</code>, <code>dayleaf_add_goal</code>, <code>dayleaf_list_notes</code>, <code>dayleaf_add_note</code> and friends.</p>
     <h3>Claude Desktop</h3>
-<pre><code>{ "mcpServers": { "dayleaf": { "command": "npx", "args": ["-y", "dayleaf-mcp"],
+<pre><code>{ "mcpServers": { "dayleaf": { "command": "npx", "args": ["-y", "--package=dayleaf", "dayleaf-mcp"],
                                "env": { "DAYLEAF_SOURCE": "claude" } } } }</code></pre>
     <h3>Claude Code</h3>
-<pre><code>claude mcp add dayleaf -- npx -y dayleaf-mcp</code></pre>
+<pre><code>claude mcp add dayleaf -- npx -y --package=dayleaf dayleaf-mcp</code></pre>
     <p>Then ask: <em>"Log today's weather in my Weather planner"</em>, <em>"What did I write about sleep last week?"</em>, <em>"Stamp a workout sticker on yesterday"</em>, <em>"Add oat milk to my Groceries note."</em></p>
 
     <h2>Agents that are not on your Mac: Meta Muse and friends</h2>
-    <p>Hosted agents cannot reach a laptop. For them Dayleaf has a cloud door: in the app (iPhone, Mac or Android, signed in) open <strong>Settings → Cloud access for agents</strong>, switch it on and tap <strong>Create API key</strong>. Dayleaf then keeps a <em>text-only</em> copy of your entries on its server (your photos, audio and video are never uploaded) and every device of your account pulls what agents write.</p>
+    <p>Hosted agents cannot reach a laptop. For them Dayleaf has a cloud door: in the app (iPhone, Mac or Android, signed in) open <strong>Settings → Agents &amp; Integrations → Cloud access for agents</strong>, switch it on and tap <strong>Create API key</strong>. Dayleaf then keeps a <em>text-only</em> copy of your entries on its server (your photos, audio and video are never uploaded) and every device of your account pulls what agents write.</p>
+    <h3>Claude and other assistants that take a connector address</h3>
+    <p>Where the assistant lets you add a custom connector, give it this address and nothing else:</p>
+<pre><code>https://date-jotter-production.up.railway.app/mcp</code></pre>
+    <p>A Dayleaf page opens. Paste your API key there and tap Connect. The assistant never sees that key: it gets one of its own, named after it, which you can revoke in Dayleaf.</p>
     <h3>Meta Muse</h3>
     <p>Muse builds its own connector from an MCP URL. Paste this into a Muse chat, then give it the API key when it asks through its credential flow:</p>
 <pre><code>Build a custom integration to Dayleaf. Its MCP server URL is
