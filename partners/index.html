@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner report, Dayleaf</title>
+  <meta name="description" content="Totals for one Dayleaf partner: visits, free months started, customers and bounties, month by month.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" href="../assets/icon.png">
+<!-- site:head -->
+<meta name="theme-color" content="#F6F0E3">
+<link rel="preload" href="../assets/fonts/inter-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css?v=e4cf36bb">
+<!-- /site:head -->
+  <style>
+    .page{max-width:calc(62rem + var(--gut)*2)}
+    .now{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:34px 0 10px;border-top:2px solid var(--ink)}
+    .now div{padding:16px 16px 18px 0;border-bottom:1px solid var(--line)}
+    .now dt{color:var(--soft);font-size:.92rem;line-height:1.3}.now dd{font-weight:600;font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.04em;line-height:1.15}
+    .page td,.page th{text-align:right;font-variant-numeric:tabular-nums}.page td:first-child,.page th:first-child{text-align:left}
+    @media(max-width:640px){.now{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+<!-- site:header -->
+<a class="skip" href="#main">Skip to the text</a>
+<header class="top"><div class="in">
+  <a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34">Dayleaf</a>
+  <nav class="links" aria-label="Main"><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/">Blog</a><a href="../support.html">Support</a></nav>
+  <a class="get" href="../index.html#get">Get Dayleaf</a>
+  <details class="menu"><summary>Menu</summary><div><a href="../index.html#features">Features</a><a href="../index.html#privacy">Privacy</a><a href="../day-one-alternatives.html">Compare</a><a href="../blog/">Blog</a><a href="../support.html">Support</a><a href="../community.html">Community</a><a href="../about.html">About</a></div></details>
+</div></header>
+<!-- /site:header -->
+  <main id="main" class="page">
+    <h1 id="brand">Partner report</h1>
+    <p id="intro">Loading…</p>
+    <div id="report" hidden>
+      <dl class="now" id="now"></dl>
+      <div class="tablebox"><table><thead><tr><th>Month</th><th>Page visits</th><th>Free months started</th><th>Paid monthly</th><th>Paid yearly</th><th>Paid once</th><th>Refunds</th><th>Bounty, USD</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <h2>How it is counted</h2>
+      <ul id="rules"></ul>
+      <p><small>Months are in UTC. The page is read-only and shows totals only. Anyone with the link can see it, so share it with care.</small></p>
+    </div>
+  </main>
+<!-- site:footer -->
+<footer class="foot"><div class="in">
+  <div><a class="logo" href="../index.html"><img src="../assets/icon.png" alt="" width="34" height="34" loading="lazy">Dayleaf</a><p>A journal that lives on your calendar. Made by one person, <a href="../about.html" style="display:inline;text-decoration:underline">Zihe Jia</a>.</p></div>
+  <div><h2>Dayleaf</h2><a href="../index.html#features">Features</a><a href="../android.html">Android</a><a href="../headless.html">AI agents and API</a><a href="../changelog.html">Changelog</a><a href="../invite.html">Invite a friend</a></div><div><h2>Compare</h2><a href="../vs-day-one.html">Day One</a><a href="../vs-apple-journal.html">Apple Journal</a><a href="../vs-journey.html">Journey</a><a href="../vs-diarly.html">Diarly</a><a href="../vs-diarium.html">Diarium</a><a href="../vs-daylio.html">Daylio</a><a href="../day-one-alternatives.html">All of them</a></div><div><h2>Read</h2><a href="../blog/">Blog</a><a href="../2027-planner.html">A planner for 2027</a><a href="../private-journal-app.html">Private journal app</a><a href="../blog/switching-from-day-one.html">Moving from Day One</a><a href="../ja/2027-techo.html">2027年の手帳</a></div><div><h2>People</h2><a href="../about.html">About Zihe</a><a href="../community.html">Community board</a><a href="../support.html">Support</a><a href="https://www.reddit.com/r/Dayleaf/" rel="me">Reddit</a><a href="https://www.youtube.com/@getdayleaf" rel="me">YouTube</a><a href="https://www.instagram.com/dayleaf.app/" rel="me">Instagram</a><a href="https://www.tiktok.com/@getdayleaf" rel="me">TikTok</a></div>
+  <div class="legal"><span>© 2026 Dayleaf</span><a href="../privacy.html">Privacy policy</a><a href="../terms.html">Terms of service</a><a href="../delete-account.html">Delete your account</a><a href="../index.html#faq">Questions</a></div>
+</div></footer>
+<!-- /site:footer -->
+  <script>
+    var token = location.hash.slice(1), $ = function (id) { return document.getElementById(id); };
+    function cell(row, text) { var c = document.createElement('td'); c.textContent = text; row.appendChild(c); }
+    function figure(name, value) { var d = document.createElement('div'), t = document.createElement('dt'), v = document.createElement('dd'); t.textContent = name; v.textContent = value; d.appendChild(t); d.appendChild(v); $('now').appendChild(d); }
+    function rule(text) { var li = document.createElement('li'); li.textContent = text; $('rules').appendChild(li); }
+    var month = function (m) { return new Date(m + '-15T00:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' }); };
+    if (!token) $('intro').textContent = 'This page opens with the link we sent you.';
+    else fetch('https://date-jotter-production.up.railway.app/api/partner/report/' + encodeURIComponent(token)).then(function (r) { if (!r.ok) throw r.status; return r.json(); }).then(function (d) {
+      var sum = function (f) { return d.months.reduce(function (a, m) { return a + f(m); }, 0); };
+      $('brand').textContent = d.brand;
+      $('intro').textContent = 'Code ' + d.code + (d.test ? '. This is a test brand: practice purchases count here.' : '.');
+      figure('Page visits', sum(function (m) { return m.scans; }));
+      figure('Free months started', sum(function (m) { return m.activations; }));
+      figure('Customers who paid', sum(function (m) { return m.conversions.monthly + m.conversions.yearly + m.conversions.lifetime; }));
+      figure('Bounty so far, USD', sum(function (m) { return m.bounty; }));
+      d.months.forEach(function (m) {
+        var r = document.createElement('tr');
+        [month(m.month), m.scans, m.activations, m.conversions.monthly, m.conversions.yearly, m.conversions.lifetime, m.refunds, m.bounty].forEach(function (x) { cell(r, x); });
+        $('rows').appendChild(r);
+      });
+      var b = d.bountyPerCustomer;
+      rule('A bounty is paid once per customer, for the first plan they pay for: ' + b.monthly + ' for monthly, ' + b.yearly + ' for yearly, ' + b.lifetime + ' for the one-time purchase, in US dollars.');
+      rule('It appears ' + d.holdDays + ' days after the payment, if the payment was not refunded. A refund after that is taken off in the month it happens.');
+      rule('Waiting for those ' + d.holdDays + ' days now: ' + d.waiting.customers + (d.waiting.customers === 1 ? ' customer, ' : ' customers, ') + d.waiting.bounty + ' US dollars.');
+      $('report').hidden = false;
+    }).catch(function (e) { $('intro').textContent = e === 404 ? 'We don’t know this link. Please ask us for a new one.' : 'The report can’t be loaded right now. Please try again in a few minutes.'; });
+  </script>
+</body>
+</html>
