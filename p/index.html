@@ -42,11 +42,13 @@
       <h2>1. Get Dayleaf</h2>
       <p>Free to download, with unlimited entries.</p>
       <div class="badges"><a class="apple" href="https://apps.apple.com/app/id6757987200"><img src="../assets/badge-appstore.svg" alt="Download Dayleaf on the App Store" width="162" height="54"></a><a class="play" href="https://play.google.com/store/apps/details?id=com.imobiapp.planner"><img src="../assets/badge-googleplay.webp" alt="Get Dayleaf on Google Play" width="181" height="54"></a></div>
+      <div id="after">
       <h2>2. Come back here and open your code</h2>
       <div class="do"><a class="get" id="open" href="#">Open my code in Dayleaf</a><button class="copy" id="copy" type="button">Copy the code</button></div>
       <p>Or type it in the app: Dayleaf Pro, then “Have a code from a planner?”.</p>
       <h2>3. Confirm in your store</h2>
       <p>The first month of Dayleaf Pro is free. After that the App Store or Google Play charges the monthly price it shows you, until you cancel. You can cancel at any time, also on the first day, and still use the month.</p>
+      </div>
     </div>
     <p><small>One code per person, for people who are new to Dayleaf Pro. This page counts how many times a card is opened, by brand and day, nothing about you. If you use the code, we keep it with your account and the dates of the subscription, so the maker of your planner can be paid. Never anything you write. <a href="../privacy.html">Privacy policy</a></small></p>
   </main>
@@ -66,7 +68,7 @@
     function unknown() {
       $('title').textContent = 'We don’t know this code.';
       $('intro').textContent = 'Check the letters on the card, or scan it again. You can still use Dayleaf without a code: it is free to download.';
-      $('open').parentNode.style.display = 'none';
+      $('after').hidden = true; $('steps').querySelector('h2').textContent = 'Get Dayleaf';
     }
     $('code').textContent = code;
     $('open').href = 'dayleaf://partner?code=' + encodeURIComponent(code);
